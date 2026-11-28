@@ -18,6 +18,87 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: 349,
+    slug: "jrmala-introduces-silent-applause-zone-after-349",
+    title: {
+      en: "Jūrmala Introduces Silent Applause Zone After Residents Complain Seagulls Are Becoming Too Confident",
+      lv: "Jūrmala ievieš Kluso aplausu zonu pēc iedzīvotāju sūdzībām, ka kaijas kļūst pārāk pārliecinātas",
+      ru: "Юрмала вводит зону тихих аплодисментов после жалоб жителей, что чайки становятся слишком самоуверенными"
+    },
+    excerpt: {
+      en: "Municipal officials in Jūrmala have unveiled Latvia’s first designated Silent Applause Zone, a 600-meter stretch of beach where clapping, cheering, and “overly triumphant gestures” are now discouraged. The move follows a summer of escalating incidents in which local seagulls allegedly interpreted human enthusiasm as a sign of weakness and began demanding snacks with “organized maritime arrogance.”",
+      lv: "Jūrmalas pašvaldība atklājusi Latvijas pirmo Kluso aplausu zonu — 600 metrus garu pludmales posmu, kurā plaukstas tricināšana, uzmundrinājumi un “pārāk triumfālas žestikulācijas” tagad tiek nevērtētas. Šis lēmums seko vasarai ar pieaugošiem incidentiem, kuros vietējās kaijas, pēc aculiecinieku stāstītā, cilvēku entuziasmu interpretējušas kā vājuma pazīmi un sākušas pieprasīt uzkodas ar “organizētu jūras aroganču”.",
+      ru: "Муниципальные власти Юрмалы открыли первую в Латвии обозначенную Зону тихих аплодисментов — 600‑метровый участок пляжа, где аплодисменты, крики и «чрезмерно триумфальные жесты» теперь не приветствуются. Решение последовало за летом нарастающих инцидентов, в которых местные чайки якобы истолковывали человеческий энтузиазм как признак слабости и начали требовать закуски с «организованным морским высокомерием»."
+    },
+    fullContent: {
+      en: `JŪRMALA — In a decision city leaders described as “regretfully necessary but spiritually on-brand,” Jūrmala City Council voted late Tuesday to establish a Silent Applause Zone near Majori Beach after months of complaints that seagulls had grown “psychologically enlarged” by the sound of tourists celebrating sunsets, volleyball points, and adequately grilled shashlik.
+
+The new regulation covers a 600-meter section of coastline between the third changing cabin and what officials referred to in the ordinance as “that café everyone claims is overpriced but still visits.” Visitors are encouraged to express approval through restrained nodding, modest eyebrow raises, or, in exceptional cases, a thoughtful exhale through the nose.
+
+Deputy Executive Director for Coastal Emotional Balance Inese Vītola said the policy was developed after the municipality recorded a 43% increase in “assertive gull encounters” compared with last summer. “At first it was isolated theft of pastries and eye contact of an intimidating quality,” Vītola told reporters at a press conference repeatedly interrupted by a bird landing on the microphone. “But by July, the gulls were operating in visible teams. They had begun waiting for applause before descending. We cannot reward that pattern.”
+
+According to a 17-page report compiled by the Jūrmala Environmental Behavior Task Group, the city documented 312 cases of seagulls taking food directly from beachgoers, 89 incidents involving what witnesses described as “judgmental hovering,” and 14 occasions in which birds allegedly stood still near lounge chairs “as if inspecting property deeds.” One pensioner from Dzintari claimed a gull stared at her smoked sprats for so long that she “voluntarily reconsidered ownership.”
+
+Local ornithologist Dr. Edgars Miezītis, who advised the city on the measure, said the issue is not aggression but morale. “The Baltic herring gull is highly responsive to social feedback,” he explained. “When 40 people clap because someone opened a bottle of sparkling wine with unusual confidence, the gull interprets this as a ceremonial surrender of the shoreline. From the bird’s perspective, applause is governance.”
+
+The new beach signage, printed in Latvian, English, Russian, and what officials described as “clear disappointed pictograms,” warns that loud displays of approval may result in intensified avian negotiation. While the policy carries no formal fine, beach stewards have been instructed to approach enthusiastic visitors and say, with professional politeness, “Please keep your victory private.”
+
+Reaction among residents has been mixed. “I support anything that lowers gull self-esteem,” said Māris Kalniņš, 58, a year-round Jūrmala resident who said he lost an entire piragi bag to “three birds and one possible ringleader.” Others questioned whether the city was overreaching. “First they ban loud joy on the beach, next they’ll regulate meaningful laughter,” said Riga visitor Elīna Straume, moments before covering her sandwich with both hands.
+
+Business owners in the area remain cautiously optimistic. The owner of the beachfront café Saule & Cenas, Līga Pabrika, said customers had become increasingly anxious. “People were no longer ordering fries because they feared public negotiations with wildlife,” she said. “If silent approval helps restore confidence, we are prepared to offer a No-Clap Combo.”
+
+Municipal officials say the program will run as a pilot through August, after which the city will assess seagull posture, sandwich retention rates, and the general emotional volume of the coastline. If successful, the model may be expanded to other high-risk areas, including the summer concert venue and one particularly vulnerable parking lot near Lielupe station.
+
+As of Wednesday evening, early results were promising. Witnesses reported noticeably calmer conditions in the restricted area, though one gull was seen standing on a trash bin for nearly twenty minutes, appearing to wait for recognition that never came.`,
+      lv: `JŪRMALA — Pēc lēmuma, ko pilsētas vadība raksturojusi kā "žēlīgi nepieciešamu, bet garīgi atbilstošu zīmējumam", Jūrmalas dome otrdienas vakarā atbalstīja Klusās aplausu zonas izveidi pie Majoru pludmales, reaģējot uz vairāku mēnešu sūdzībām, ka kaijas kļuvušas "psiholoģiski pāraugušas" no tūristu sauleslielu, volejbola punktu un pienācīgi grilēta šašlika svinēšanas skaņām.
+
+Jaunais noteikums attiecas uz 600 metru garu piekrastes posmu starp trešo ģērbtuvi un to, ko rīkojumā amatpersonas nosaukušas par "to kafejnīcu, par kuru visi sūdzas, ka tur dārgi, bet tomēr turp dodas". Apmeklētājiem ieteicams izteikt atzinību ar ierobežotu galvas mājienu, piesardzīgu uzacu pacelšanu vai, izņēmuma gadījumos, pārdomātu izelpu caur degunu.
+
+Krasta emocionālā līdzsvara viceizpilddirektore Inese Vītola sacīja, ka politiku izstrādāja pēc tam, kad pašvaldība fiksēja 43% pieaugumu "uzbrūkošu kaiju incidentu" skaitā salīdzinājumā ar pagājušo vasaru. "Sākumā tas bija izolēti priekšmetu zagšanas gadījumi un ierobežojoša acu kontakta pakāpe," Vītola sacīja žurnālistiem preses konferencē, kuru vairākkārt pārtrauca putns, piesēžot uz mikrofona. "Bet līdz jūlijam kaijas darbojās redzamās komandās. Tās sāka gaidīt aplausus pirms nolaišanās. Mēs nevaram tādu uzvedību atbalstīt."
+
+Saskaņā ar 17 lappušu ziņojumu, ko sagatavojusi Jūrmalas Vides uzvedības darba grupa, pilsēta dokumentēja 312 gadījumus, kad kaijas tieši atņēmušas ēdienu piekrastes apmeklētājiem, 89 incidentus, kuros liecinieki aprakstīja "vērtējošu virsū lidināšanos", un 14 reizes, kad putni it kā stāvējuši nekustīgi pie sauļošanās krēsliem "it kā pārbaudot īpašuma tiesību dokumentus". Viena pensionāre no Dzintariem apgalvoja, ka kaija tik ilgi skatījusies uz viņas kūpināto sieru, ka viņa "brīvprātīgi pārdomāja īpašumtiesības".
+
+Vietējais ornitologs Dr. Edgars Miezītis, kurš konsultēja pilsētu šajā jautājumā, teica, ka problēma nav agresijā, bet morālē. "Baltijas reņģu kaija ļoti jūtīgas reaģē uz sociālo atgriezenisko saiti," viņš paskaidroja. "Kad 40 cilvēki aplaudē tāpēc, ka kāds atvēris pudeli dzirkstošā vīna ar netipisku pārliecību, kaija to uztver kā ceremoniju par piekrastes nodošanu. No putna viedokļa aplausi ir pārvaldība."
+
+Jaunās pludmales zīmes, uzdrukātas latviešu, angļu, krievu valodā un to, ko amatpersonas aprakstīja kā "skaidras, vīlušas piktogrammas", brīdina, ka skaļas piekrišanas demonstrācijas var novest pie intensīvākām putnu sarunām. Lai gan politika neparedz formālas naudas sodus, pludmales uzraugi saņēmuši norādījumus pieiet pie entuziastiskiem apmeklētājiem un ar profesionālu laipnību pateikt: "Lūdzu, paturiet savu uzvaru pie sevis."
+
+Iedzīvotāju reakcija bijusi dalīta. "Es atbalstu visu, kas noliedz kaiju pašcieņu," sacīja 58 gadus vecais Māris Kalniņš, visu gadu Jūrmalā dzīvojošs iedzīvotājs, kurš apgalvoja, ka zaudējis veselu pīrāgu maisu "trīs putniem un vienam iespējamiem līderim". Citi vaicāja, vai pilsēta neiet par tālu. "Vispirms aizliedz skaļu prieku pludmalē, tad regulēs nozīmīgus smieklus," sacīja Rīgas viesuļotāja Elīna Straume mirkli pirms tam, kad viņa abas rokas uzlika virs savas sendviča.
+
+Vietējie uzņēmēji ir piesardzīgi optimistiski. Pludmales kafejnīcas Saule & Cenas īpašniece Līga Pabrika teica, ka klienti kļuvuši arvien nemierīgāki. "Cilvēki vairs nepasūtīja frī kartupeļus, jo baidījās no publiskām sarunām ar savvaļas dzīvniekiem," viņa skaidroja. "Ja klusa piekrišana palīdz atjaunot pārliecību, mēs esam gatavi piedāvāt Klusu aplausu komplektu."
+
+Pašvaldība norāda, ka programma darbosies kā pilots līdz augustam, pēc tam pilsēta novērtēs kaiju stāju, sendviču saglabāšanas rādītājus un piekrastes kopējo emocionālo skaļumu. Ja tas būs veiksmīgi, modeli var paplašināt uz citiem riska objektiem, tostarp vasaras koncertu norises vietu un vienu it īpaši neaizsargātu stāvlaukumu pie Lielupes stacijas.
+
+Ceturtdienas vakarā agrīnie rezultāti bija cerīgi. Liecinieki ziņoja par pamanāmi mierīgāku noskaņu ierobežotajā zonā, lai gan viena kaija tika pamanīta stāvam uz atkritumu tvertnes gandrīz divdesmit minūtes, it kā gaidot atzinību, kas nekad nav nākusi.`,
+      ru: `ЮРМАЛА — В решении, которое городские власти охарактеризовали как «с сожалением необходимое, но духовно соответствующее», Городской совет Юрмалы во вторник вечером проголосовал за создание Зоны тихих аплодисментов у пляжа Маджори после нескольких месяцев жалоб на то, что чайки «психологически раздулось» от звуков туристов, празднующих закаты, очки в волейболе и удачно приготовленные шашлыки.
+
+Новое постановление охватывает 600‑метровый участок побережья между третьей кабиной для переодевания и тем самым кафе, которое все называют дорогим, но всё равно посещают. Посетителям настоятельно рекомендуют выражать одобрение сдержанным кивком, скромным поднятием бровей или, в исключительных случаях, вдумчивым выдохом через нос.
+
+Заместитель исполнительного директора по прибрежному эмоциональному балансу Инесе Витола заявила, что политика была разработана после того, как в муниципалитете зафиксировали 43% рост «столкновений с напористыми чайками» по сравнению с прошлым летом. «Поначалу это были единичные кражи выпечки и пугающе пронизывающие зрительные контакты», — сказала Витола журналистам на пресс‑конференции, которую не раз прерывало садящееся на микрофон пернатое. «Но к июлю чайки начали действовать видимыми командами. Они стали ждать аплодисментов, прежде чем опуститься. Такое поведение нельзя поощрять». 
+
+Согласно 17‑страничному докладу, подготовленному Рабочей группой по экологическому поведению Юрмалы, город зафиксировал 312 случаев, когда чайки отбирали еду прямо у отдыхающих, 89 инцидентов, которые свидетели описали как «осуждающее кружение в воздухе», и 14 случаев, когда птицы якобы замирали у шезлонгов «как будто проверяют право собственности». Одна пенсионерка из Дзинтари утверждала, что чайка так долго уставилась на её копченую кильку, что она «добровольно пересмотрела понятие собственности». 
+
+Местный орнитолог доктор Эдгарс Миезитис, консультировавший город по этому вопросу, сказал, что дело не в агрессии, а в моральном состоянии. «Балтийская серебристая чайка сильно реагирует на социальную обратную связь», — объяснил он. «Когда 40 человек аплодируют тому, что кто‑то с необычной уверенностью открыл бутылку игристого, чайка воспринимает это как церемоническую капитуляцию побережья. С точки зрения птицы, аплодисменты — это управление». 
+
+Новые таблички на пляже, напечатанные на латышском, английском, русском и, как отметили чиновники, «понятных разочарованных пиктограммах», предупреждают, что громкие проявления одобрения могут привести к усилению переговоров с птицами. Хотя за нарушение формального штрафа не предусмотрено, пляжным смотрителям поручено подходить к слишком восторженным отдыхающим и с профессиональной вежливостью говорить: «Пожалуйста, держите вашу победу при себе». 
+
+Реакция жителей разделилась. «Поддерживаю всё, что понижает самооценку чаек», — заявил 58‑летний круглый год проживающий в Юрмале Марис Калниньш, который говорит, что потерял целый пакет пирагов из‑за «трёх птиц и возможного организатора». Другие усомнились, не зашёл ли город слишком далеко. «Сначала запретят громкую радость на пляже, потом будут регулировать осмысленный смех», — сказала притом посетительница из Риги Элина Страуме, за мгновение до того как прикрыть бутерброд обеими руками.
+
+Владельцы бизнеса в районе остаются осторожно оптимистичными. Владелица прибрежного кафе Saule & Cenas Лига Пабрика сообщила, что клиенты становились всё более тревожными. «Люди перестали заказывать картошку фри, потому что боялись публичных переговоров с местной фауной», — сказала она. «Если тихое одобрение поможет вернуть уверенность, мы готовы предложить Комбо без аплодисментов». 
+
+Муниципальные чиновники заявляют, что программа будет действовать в пилотном режиме до августа, после чего город оценит осанку чаек, показатели сохранности сэндвичей и общий эмоциональный уровень побережья. В случае успеха модель может быть расширена на другие зоны повышенного риска, включая летнюю концертную площадку и одну особенно уязвимую парковку у станции Лиелупе. 
+
+К вечеру среды первые результаты выглядели обнадеживающе: очевидцы отметили заметное успокоение в ограниченном участке, хотя одну чайку видели стоящей на мусорном баке почти двадцать минут — будто в ожидании признания, которое так и не последовало.`
+    },
+    date: "Nov 28, 2026",
+    category: { en: "Science", lv: "Zinātne", ru: "Наука" },
+    categories: ["opinion"],
+    type: "news",
+    readTime: "5 min read",
+    imageUrl: "https://picsum.photos/seed/349/800/600",
+    author: { en: "By Andris Ozoliņš", lv: "Rakstījis Andris Ozoliņš", ru: "Автор: Андрис Озолиньш" },
+    featured: true
+  },
+  {
     id: 348,
     slug: "jrmala-residents-introduce-quiet-bidding-war",
     title: {
@@ -96,7 +177,7 @@ Ceturtdienas vakarā tiek ziņots, ka Vienības prospekta iedzīvotāji plāno J
     readTime: "6 min read",
     imageUrl: "https://picsum.photos/seed/348/800/600",
     author: { en: "By Jānis Liepa", lv: "Rakstījis Jānis Liepa", ru: "Автор: Янис Лиепа" },
-    featured: true
+    featured: false
   },
   {
     id: 347,
