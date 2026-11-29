@@ -18,6 +18,93 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: 350,
+    slug: "riga-introduces-polite-potholes-that-apologize-350",
+    title: {
+      en: "Riga Introduces ‘Polite Potholes’ That Apologize to Drivers in Three Languages Before Damaging Suspension",
+      lv: "Rīga ievieš „pieklājīgās bedres”, kas trīs valodās atvainojas vadītājiem pirms sabojā balstiekārtu",
+      ru: "Рига вводит «вежливые ямы», которые извиняются перед водителями на трех языках перед повреждением подвески"
+    },
+    excerpt: {
+      en: "After years of complaints about road conditions, Riga municipality has unveiled a pilot program equipping major potholes with solar-powered speakers that issue brief, culturally sensitive apologies moments before impact. Officials say the initiative will improve public trust without the unnecessary expense of actually repairing the roads.",
+      lv: "Pēc gadu sūdzībām par ceļu stāvokli Rīgas dome atklāja pilotprogrammu, aprīkojot lielākās bedres ar saules enerģijas skaļruņiem, kas izsaka īsus, kulturāli jūtīgus atvainojumus mirkļus pirms trieciena.",
+      ru: "После многих лет жалоб на состояние дорог муниципалитет Риги запустил пилотную программу: крупные ямы оснастили солнечными динамиками, которые за несколько секунд до удара произносят короткие, культурно-чувствительные извинения. По словам чиновников, инициатива повысит доверие населения без ненужных расходов на фактический ремонт дорог."
+    },
+    fullContent: {
+      en: `RIGA — In what city leaders are calling a “human-centered mobility innovation,” Riga municipality on Tuesday launched the country’s first network of so-called Polite Potholes, a smart infrastructure project designed to verbally apologize to motorists seconds before their vehicle disappears into a depression in the asphalt.
+
+The pilot program, funded through a €2.8 million combination of EU resilience money, municipal digitization grants, and “leftover tram strategy funds,” has so far upgraded 47 of the capital’s most politically sensitive potholes. Each cavity is fitted with a moisture-resistant speaker, a vibration sensor, and a compact solar panel mounted on a nearby bent traffic sign. As a vehicle approaches, the pothole emits one of several recorded phrases in Latvian, Russian, and English, including “We regret the inconvenience,” “Please maintain emotional distance,” and, in premium zones of the city center, “Thank you for your patience during ongoing conceptual improvement.”
+
+Deputy Chair of Transport Modernization Ilze Pabrika said the city had listened closely to residents’ concerns.
+
+“People kept telling us the roads felt hostile,” Pabrika said during a press conference held beside a crater on Dzirnavu Street that has now been officially designated a smart pilot site. “We asked ourselves: what if the problem is not the hole, but the communication style of the hole? In Northern Europe, dignity matters.”
+
+According to municipal data, average driver satisfaction rose 18 percent during closed testing, despite measurable increases in axle trauma. Officials noted that when a pothole says “sorry” before impact, drivers report feeling “seen,” “respected,” and “less personally attacked by the state.” One survey respondent from Purvciems wrote that after hearing “Atvainojamies par sagādātajām neērtībām” moments before losing a hubcap, he felt “a surprisingly mature sense of closure.”
+
+The city contracted local startup BedreTech, founded by three former app developers and one man described in company literature as “a legendary road realist from Ogre.” Chief Executive Mārtiņš Feldmanis said the technology represents the future of Baltic urbanism.
+
+“In the old model, a pothole was silent, cold, inaccessible,” Feldmanis explained, demonstrating a deluxe unit with adaptive politeness settings. “Now it interacts. If the incoming car is a luxury SUV, the apology is slightly firmer. If it’s a 2004 Volvo with two fishing rods inside, the tone becomes more intimate, almost pastoral.”
+
+Not everyone is convinced. Road safety researcher Dr. Evita Lāce of the Institute for Practical Infrastructure said the city may be over-prioritizing emotional design. “Traditionally, road maintenance involves asphalt,” she said. “This new model appears to involve a female voice saying ‘oops’ in impeccable Latvian while your wheel enters another legal dimension.”
+
+Still, some residents welcomed the effort. Jurmala pensioner Aivars Krūmiņš, who drove to Riga for a medical appointment and encountered six apologetic hazards in under twelve minutes, described the experience as “the most courteous municipal failure I have ever witnessed.” He added that one pothole near the Central Station switched to English upon detecting his rental car and called him “dear guest,” which he found “touching but structurally insufficient.”
+
+Encouraged by the initial response, officials say the next phase may include subscription-based features such as personalized apologies, holiday greetings, and a loyalty program in which every tenth impact triggers a free car wash voucher valid in Salaspils. City planners are also exploring whether zebra crossings can be taught to sigh audibly when ignored.
+
+As evening traffic resumed Tuesday, a newly activated pothole on Brīvības Street apologized 312 times before sunset, briefly malfunctioned into French, and then fell silent after being filled accidentally by a private resident with unauthorized gravel. Municipal inspectors have since classified the incident as vandalism.`,
+      lv: `RĪGA — To, ko pilsētas vadītāji dēvē par „uz cilvēku orientētu mobilitātes inovāciju”, otrdien Rīgas dome oficiāli palaida valstī pirmo tā saukto Pieklājīgo Bedru tīklu — gudru infrastruktūras projektu, kas paredz, ka bedrēs uzstādītie ierīces vārdiski atvainojas vadītājiem dažas sekundes pirms viņu auto ielīst asfalta ieplakā.
+
+Pilotprogramma, kas finansēta ar 2,8 miljonu eiro kombināciju no ES noturības līdzekļiem, pašvaldības digitālās transformācijas grantiem un „pārpalikušajiem tramvaja stratēģijas līdzekļiem”, līdz šim ir aprīkojusi 47 no galvaspilsētas politiski jutīgākajām bedrēm. Katrā ieplakā ir mitrumizturīgs skaļrunis, vibrācijas sensors un kompaktā saules baterija, kas uzstādīta uz tuvējā noliekta ceļa zīmes staba. Tuvojoties transportlīdzeklim, bedre atskaņo vienu no vairākām ierakstītām frāzēm latviešu, krievu un angļu valodā, tostarp „Atvainojamies par sagādātajām neērtībām”, „Lūdzu, uzturiet emocionālu distanci” un, prestižākajās pilsētas centra zonās, „Paldies par pacietību notiekošās konceptuālās uzlabošanas laikā.”
+
+Transporta modernizācijas vietniece Ilze Pabrika sacīja, ka pilsēta rūpīgi uzklausījusi iedzīvotāju bažas.
+
+„Cilvēki mums nepārtraukti teica, ka ceļi šķiet naidīgi,” Pabrika sacīja preses konferencē blakus krāterim Dzirnavu ielā, kas tagad oficiāli iecelts par gudru pilotvietu. „Mēs jautājām sev: kas, ja problēma nav bedre, bet bedres komunikācijas stils? Ziemeļeiropā cieņa ir svarīga.”
+
+Pēc pašvaldības datiem, vidējais vadītāju apmierinātības rādītājs slēgtos testos pieauga par 18 procentiem, neraugoties uz mērāmiem pieaugumiem assu traumās. Iestāde norādīja, ka, ja bedre pirms trieciena pasaka „piedodiet”, vadītāji ziņo, ka jūtas „redzēti”, „cieņā” un „mazāk personīgi apvainoti no valsts puses”. Vienā aptaujas atbildē no Purvciema kāds vīrietis rakstīja, ka pēc frāzes „Atvainojamies par sagādātajām neērtībām”, ko dzirdēja brīdi pirms zaudētā diska vāciņa, viņam radās „pārsteidzoši brieduma pilna aizvēršanās sajūta.”
+
+Pilsēta līgumu slēdza ar vietējo jaunuzņēmumu BedreTech, kuru dibināja trīs bijušie lietotņu izstrādātāji un viens vīrietis, ko uzņēmuma materiālos dēvē par „leģendāru ceļu realistu no Ogres”. Izpilddirektors Mārtiņš Feldmanis sacīja, ka tehnoloģija pārstāv Baltijas urbanisma nākotni.
+
+„Vecajā modelī bedre bija klusa, auksta, nepieejama,” Feldmanis skaidroja, demonstrējot luksusa vienību ar adaptīvām pieklājības iestatēm. „Tagad tā mijiedarbojas. Ja tuvojas luksusa apvidus automobilis, atvainošanās tonis ir nedaudz stingrāks. Ja tas ir 2004. gada Volvo ar divām makšķerēm salonā, tonis kļūst intīmāks, gandrīz pastorāls.”
+
+Ne visi ir pārliecināti. Ceļu drošības pētniece Dr. Evita Lāce no Praktiskās infrastruktūras institūta sacīja, ka pilsēta var pārāk lielu uzmanību veltīt emocionālajam dizainam. „Tradicionāli ceļu uzturēšana nozīmē asfaltu,” viņa teica. „Šķiet, ka šis jaunais modelis ietver sieviešu balsi, kas nevainojamā latviešu valodā saka „ups”, kamēr jūsu ritenis ieiet citā tiesiskā dimensijā.”
+
+Tomēr daži iedzīvotāji šo pasākumu uzņēma ar labvēlību. Jūrmalas pensionārs Aivars Krūmiņš, kurš brauca uz Rīgu uz medicīnisku pierakstu un nepilnu divpadsmit minūšu laikā sastapa sešas atvainojošas briesmas, pieredzi raksturoja kā „vispieklājīgāko pašvaldības kļūmi, ko jebkad esmu redzējis”. Viņš piebilda, ka viena bedre pie Centrālās stacijas, konstatējot viņa nomas auto, pārslēdzās uz angļu valodu un uzrunāja viņu ar „dear guest”, ko viņš uzskatīja par „emocionāli šarmantu, bet strukturāli nepietiekamu.”
+
+Iedrošināti pēc sākotnējās atsauksmes, amatpersonas saka, ka nākamajā fāzē varētu parādīties abonēšanas iespējas, piemēram, personalizētas atvainošanās, svētku sveicieni un lojalitātes programma, kurā katrs desmitais triecienā aktivizē bezmaksas auto mazgāšanas kuponu, derīgu Salaspilī. Pilsētplānotāji arī izpēta, vai gājēju pārejas var iemācīt skaļi nopūsties, kad tās tiek ignorētas.
+
+Kad vakarā satiksme atsākās, uz Brīvības ielas tikko aktivizētā bedre līdz saulrietam atvainojās 312 reizēs, īslaicīgi pārgāja uz franču valodu un pēc tam apklusa, jo to nejauši piepildīja privātpersona ar neatļautu grants. Pašvaldības inspektori kopš tā brīža šo incidentu ir klasificējuši kā vandalismu.`,
+      ru: `РИГА — В том, что городские власти называют «человекоориентированной инновацией в мобильности», муниципалитет Риги во вторник запустил первую в стране сеть так называемых «вежливых ям» — умный инфраструктурный проект, рассчитанный на то, чтобы словесно извиняться перед водителем за секунды до того, как его автомобиль провалится в углубление в асфальте.
+
+Пилотная программа, финансируемая за счет €2,8 млн в виде сочетания средств ЕС на устойчивость, муниципальных грантов на цифровизацию и «остатков средств на трамвайную стратегию», пока обновила 47 самых политически чувствительных ям столицы. Каждая впадина оборудована влагозащищённым динамиком, датчиком вибрации и компактной солнечной панелью, установленной на рядом стоящем согнутом дорожном знаке. По мере приближения автомобиля яма издаёт одну из записанных фраз на латышском, русском и английском, включая «Приносим извинения за неудобства», «Пожалуйста, соблюдайте эмоциональную дистанцию» и, в премиальных зонах в центре города, «Благодарим за терпение в период продолжающегося концептуального улучшения».
+
+Заместитель председателя по модернизации транспорта Илзе Пабрика заявила, что город внимательно прислушивался к жалобам жителей.
+
+«Люди всё время говорили нам, что дороги кажутся враждебными», — сказала Пабрика на пресс-конференции у кратера на улице Дзирнаву, который теперь официально признан умным пилотным участком. «Мы спросили себя: что если проблема не в яме, а в стиле общения ямы? В Северной Европе достоинство имеет значение».
+
+По данным муниципалитета, средний уровень удовлетворённости водителей вырос на 18 процентов во время закрытого тестирования, несмотря на измеримый рост повреждений осей. Чиновники отметили, что когда яма говорит «извините» перед ударом, водители сообщают, что чувствуют себя «видимыми», «уважаемыми» и «меньше ощущают личное нападение со стороны государства». Один респондент из Пурвциемса написал, что после того как за мгновение до потери колпаков он услышал латышскую фразу «Atvainojamies par sagādātajām neērtībām» («Приносим извинения за причинённые неудобства»), у него возникло «удивительно зрелое чувство завершённости».
+
+Город заключил контракт с местным стартапом BedreTech, основанным тремя бывшими разработчиками приложений и одним человеком, в фирменной литературе описанным как «легендарный реалист дорог из Огре». Генеральный директор Мартиньш Фельдманис сказал, что технология представляет будущее балтийского урбанизма.
+
+«В старой модели яма была молчалива, холодна, недоступна», — объяснил Фельдманис, демонстрируя делюкс‑блок с адаптивными настройками вежливости. «Теперь она взаимодействует. Если приближается роскошный внедорожник, извинение звучит чуть твёрже. Если это Volvo 2004 года с двумя удочками внутри, тон становится более интимным, почти пасторальным».
+
+Не все в восторге. Исследователь безопасности дорожного движения доктор Эвита Лаче из Института практической инфраструктуры сказала, что город может чрезмерно переоценивать значение эмоционального дизайна. «Традиционно обслуживание дорог предполагает асфальт», — сказала она. «Эта новая модель, похоже, предполагает женский голос, говорящий «ой» на безукоризненном латышском, в то время как ваше колесо входит в другую правовую реальность».
+
+Тем не менее некоторые жители приветствовали инициативу. Юрмальский пенсионер Айварс Круминьш, который приехал в Ригу на приём к врачу и за двенадцать минут столкнулся с шестью извиняющимися опасностями, назвал опыт «самым вежливым муниципальным провалом, который я когда-либо видел». Он добавил, что одна яма у Центрального вокзала переключилась на английский, обнаружив его арендованную машину, и назвала его «dear guest» («дорогой гость»), что он признал «тронувшим, но структурно недостаточным».
+
+Воодушевлённые первоначальной реакцией, чиновники заявляют, что на следующем этапе могут появиться платные функции подписки, такие как персонализированные извинения, праздничные поздравления и программа лояльности, по которой каждый десятый удар дарит купон на бесплатную мойку автомобиля, действительный в Саласпилсе. Городские планировщики также изучают возможность научить пешеходные переходы громко вздыхать, если их игнорируют.
+
+Когда во вторник вечером возобновилось движение, недавно активированная яма на улице Бривибас извинилась 312 раз до заката, коротко дала сбой и переключилась на французский, а затем замолчала после того, как её по ошибке засыпал частный житель несанкционированным гравием. Муниципальные инспекторы классифицировали инцидент как вандализм.`
+    },
+    date: "Nov 29, 2026",
+    category: { en: "Opinion", lv: "Viedoklis", ru: "Мнение" },
+    categories: ["opinion"],
+    type: "news",
+    readTime: "6 min read",
+    imageUrl: "https://picsum.photos/seed/350/800/600",
+    author: { en: "By Andris Ozoliņš", lv: "Rakstījis Andris Ozoliņš", ru: "Автор: Андрис Озолиньш" },
+    featured: true
+  },
+  {
     id: 349,
     slug: "jrmala-introduces-silent-applause-zone-after-349",
     title: {
@@ -96,7 +183,7 @@ Ceturtdienas vakarā agrīnie rezultāti bija cerīgi. Liecinieki ziņoja par pa
     readTime: "5 min read",
     imageUrl: "https://picsum.photos/seed/349/800/600",
     author: { en: "By Andris Ozoliņš", lv: "Rakstījis Andris Ozoliņš", ru: "Автор: Андрис Озолиньш" },
-    featured: true
+    featured: false
   },
   {
     id: 348,
