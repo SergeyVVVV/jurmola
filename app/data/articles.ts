@@ -18,6 +18,93 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: 351,
+    slug: "riga-introduces-polite-silence-zones-on-351",
+    title: {
+      en: "Riga Introduces ‘Polite Silence Zones’ on Public Transport After Residents Complain Small Talk Is Reaching Swedish Levels",
+      lv: "Rīga ievieš „Pieklājīgas klusuma zonas” sabiedriskajā transportā pēc iedzīvotāju sūdzībām, ka mazās sarunas sasniedz zviedru līmeni",
+      ru: "Рига вводит «Зоны вежливого молчания» в общественном транспорте после жалоб жителей, что светская болтовня достигает шведских масштабов"
+    },
+    excerpt: {
+      en: "Following a sharp increase in unsolicited friendliness on trams and regional buses, Riga officials have approved a network of designated ‘Polite Silence Zones’ intended to preserve the city’s traditional atmosphere of quiet endurance. Commuters say the measure comes not a moment too soon after several alarming incidents involving eye contact, weather commentary, and one reported smile near Jugla.",
+      lv: "Pēc straujas nesolicited draudzības pieauguma tramvajos un reģionālajos autobusos Rīgas pašvaldība apstiprinājusi tīklu ar īpašām „Pieklājīgās klusuma zonām”, lai saglabātu pilsētas tradicionālo klusās pacietības gaisotni. Pasažieri saka, ka pasākums ir vajadzīgs laicīgi pēc vairākiem satraucošiem incidentiem, kuros iesaistīts acu kontakts, laikapstākļu komentāri un viens reģistrēts smaids pie Juglas.",
+      ru: "После резкого роста нежелательной дружелюбности в трамваях и междугородних автобусах чиновники Риги утвердили сеть обозначенных «Зон вежливого молчания», призванных сохранить традиционную городскую атмосферу тихого терпения. Коммютеры говорят, что мера пришла как нельзя кстати после нескольких тревожных инцидентов с визуальным контактом, комментариями про погоду и одним зарегистрированным улыбочным случаем возле Юглы."
+    },
+    fullContent: {
+      en: `RIGA — In what city leaders are calling a decisive step to protect Latvia’s intangible cultural heritage, the Riga Municipal Transport Authority on Tuesday unveiled a new initiative establishing ‘Polite Silence Zones’ across selected trams, trolleybuses, and suburban rail carriages after a recent study found conversation among strangers had risen 14% since last autumn.
+
+The report, commissioned by the Department of Civic Emotional Climate, documented 312 verified instances of unsolicited small talk on public transport between September and February, including 89 comments about snow conditions, 41 mutually acknowledged sighs that escalated into full exchanges, and one particularly severe case in which two passengers discussed mushroom foraging for three stops without prior introduction.
+
+‘We are not against communication in principle,’ said transport spokesperson Elīna Vārpa at a press conference held in a room where journalists were asked to sit at least one chair apart. ‘But Riga’s identity has always been built on respectful distance, layered clothing, and a shared understanding that if a stranger begins speaking to you before Salaspils, something administrative has gone wrong.’
+
+Under the new system, the rear sections of Tram 6, Trolleybus 14, and selected Jūrmala-bound trains will be marked with dark blue decals depicting a neutral expression and the words: ‘Quietly Existing Together.’ Within these areas, passengers will be encouraged to look out the window, reread old messages, or maintain the traditional fixed stare directed approximately 40 centimeters above the opposite person’s shoulder.
+
+Authorities say the program became urgent after several residents reported ‘social overstimulation’ during the unusually mild winter. One commuter, 34-year-old accountant Mārtiņš Ozols, described a February incident on Bus 22 in which another passenger not only asked whether the seat was free, but later followed up with ‘crazy weather, isn’t it?’
+
+‘I was not prepared,’ Ozols told Jurmala Telegraphs, standing outside the Central Market with the expression of a man who had seen too much. ‘At first I thought he was conducting a survey or trying to sell me vitamins. But then he just wanted to talk. For no reason. It felt imported.’
+
+The municipality has allocated €218,000 to the pilot program, including funds for signage, conductor training, and an emergency response protocol for cases of escalating friendliness. Conductors will receive instruction on de-escalation techniques such as strategic ticket-checking, prolonged announcement recitation, and, in extreme situations, introducing a discussion about apartment heating bills to immediately neutralize enthusiasm.
+
+Not everyone supports the policy. The Association of Spontaneously Sociable Residents, founded earlier this year by three exchange students and one man from Cēsis described by neighbors as ‘surprisingly open,’ argues the city is overreacting. ‘Human warmth should not be treated like invasive hogweed,’ said association chairperson Roberts Kļava. ‘Sometimes people genuinely want to share a story about discounted dill or ask whether this train stops in Dubulti.’
+
+Still, public opinion appears firmly on the side of controlled emotional containment. In a Norstat survey of 1,200 residents across Riga and Jūrmala, 67% said they supported the Silence Zones, 21% said they supported them but did not wish to discuss it, and 9% refused to answer despite clearly having an opinion.
+
+Jūrmala officials are already considering an expanded summer version for beach trains, where seasonal tourists have historically introduced destabilizing levels of cheerfulness. ‘Every June, people arrive with sandals, questions, and a visible interest in interacting,’ said regional planner Inga Kārkle. ‘We must be realistic about the pressure this places on local ecosystems.’
+
+As workers installed the first decals at Riga Central Station, most commuters passed without comment, preserving the spirit of the initiative before it had even formally begun. One elderly passenger glanced at the sign, nodded almost imperceptibly, and resumed staring into the middle distance — a gesture city officials later described as ‘the strongest endorsement currently available.’`,
+      lv: `RĪGA — To, ko pilsētas līderi sauc par izšķirošu soli Latvijas nemateriālā kultūras mantojuma aizsardzībā, otrdien atklāja Rīgas pašvaldības transporta pārvalde, paziņojot par jaunu iniciatīvu — „Pieklājīgās klusuma zonas” izvēlētos tramvajos, trolejbusos un priekšpilsētu vilcienu vagonos — pēc tam, kad nesen veikts pētījums atklāja, ka sarunas starp svešiniekiem sabiedriskajā transportā kopš pagājušā rudens ir pieaugušas par 14%.
+
+Pētījums, kuru pasūtīja Pilsoniskās emocionālās vides departaments, dokumentēja 312 apstiprinātas nesankcionētu nelielo sarunu epizodes sabiedriskajā transportā no septembra līdz februārim, tostarp 89 komentārus par sniega stāvokli, 41 savstarpēji atzītu nopūtu, kas eskalējās līdz pilnvērtīgām sarunām, un vienu sevišķi smagu gadījumu, kad divi pasažieri trīs pieturu garumā pārrunāja sēņu lasīšanu, neveicot iepriekšēju iepazīšanos.
+
+„Mēs principiāli neesam pret komunikāciju,” preses konferencē sacīja transporta pārstāve Elīna Vārpa, kas notika telpā, kur žurnālistiem lūdza sēdēt vismaz pa vienam krēslam attālumā. „Bet Rīgas identitāte vienmēr ir balstījusies uz respektablu attālumu, slāņainu apģērbu un kopīgu izpratni, ka, ja svešinieks sāk ar jums runāt vēl pirms Salaspils, ir notikusi administratīva kļūme.”
+
+Saskaņā ar jauno sistēmu Tramvaja 6 aizmugurējās daļas, Trolejbusa 14 un izvēlētu Jūrmalas maršrutu vilcienu vagonu aizmugures tiks atzīmētas ar tumši ziliem uzlīmes lauciņiem, kuros attēlota neitrāla sejas izteiksme un uzraksts: „Kopā klusi pastāvot.” Šajās zonās pasažieriem tiks ieteikts skatīties pa logu, pārlasīt vecas ziņas vai uzturēt tradicionālo fiksēto skatienu, vērstu aptuveni 40 centimetrus virs pretējā cilvēka pleca.
+
+Iestādes norāda, ka programma kļuva steidzama pēc tam, kad vairāki iedzīvotāji ziņoja par „sociālu pārstimulāciju” netipiski mērenās ziemas laikā. Viens pasažieris, 34 gadus vecais grāmatvedis Mārtiņš Ozols, aprakstīja februāra incidentu autobusā 22, kurā cits pasažieris ne tikai pajautāja, vai sēdeklis ir brīvs, bet vēlāk papildināja ar „trakie laikapstākļi, vai ne?”
+
+„Es nebiju tam gatavs,” Ozols pastāstīja Jūrmalas Telegrafam, stāvot pie Centrāltirgus ar tāda vīrieša izteiksmi, kas redzējis par daudz. „Sākumā domāju, ka viņš veic aptauju vai mēģina pārdot vitamīnus. Bet tad viņš vienkārši gribēja runāt. Bez iemesla. Sajūta bija importēta.”
+
+Pašvaldība pilotprojektam piešķīrusi 218 000 eiro, ieskaitot līdzekļus zīmju izgatavošanai, konduktoru apmācībai un ārkārtas reaģēšanas protokolam gadījumiem, kad draudzīgums sāk eskalēt. Konduktori saņems instrukcijas par deeskalācijas paņēmieniem, piemēram, stratēģisku biļešu pārbaudi, ilgstošu paziņojumu atkārtošanu un, ekstrēmās situācijās, sarunas uzsākšanu par mājokļa apkures rēķiniem, lai nekavējoties neitralizētu pārāk lielu entuziasmu.
+
+Ne visi atbalsta šo politiku. Asociācija „Spontānie sabiedriskie iedzīvotāji”, kuru šā gada sākumā dibināja trīs apmaiņas studenti un viens kaimiņu aprakstīts kā „pārsteidzoši atvērts” cēsnieks, uzskata, ka pilsēta pārspīlē. „Cilvēku siltumu nevajadzētu uzlūkot kā invazīvu diždadzi,” sacīja asociācijas priekšsēdētājs Roberts Kļava. „Dažkārt cilvēki patiesi vēlas padalīties ar stāstu par atlaidē nopirktajiem dilles stāķiem vai pajautāt, vai šis vilciens apstājas Dubultos.”
+
+Tomēr sabiedriskā doma šķiet stingri par emocionālās kontroles uzturēšanu. Norstat aptaujā, kurā piedalījās 1 200 iedzīvotāju Rīgā un Jūrmalā, 67% sacīja, ka atbalsta Klusuma zonas, 21% teica, ka atbalsta tās, bet nevēlas par to runāt, un 9% atteicās atbildēt, lai gan acīmredzami bija viedoklis.
+
+Jūrmalas amatpersonas jau apsver paplašinātu vasaras versiju pludmales vilcieniem, kur sezonas tūristi tradicionāli ievieš destabilizējošu priecīguma līmeni. „Katru jūniju cilvēki ierodas ar sandales, jautājumiem un acīmredzamu interesi sazināties,” sacīja reģionālā plānotāja Inga Kārkle. „Mums jābūt reālistiem attiecībā uz spiedienu, ko tas rada vietējām ekosistēmām.”
+
+Kamēr darbinieki uzstādīja pirmās uzlīmes Rīgas Centrālajā stacijā, lielākā daļa pasažieru pagāja bez komentāriem, saglabājot iniciatīvas garu vēl pirms tā oficiāli bija sācies. Viens sirmgalvis ieskatījās uz zīmes, gandrīz nemanāmi pamāja ar galvu un atsāka skatīties tālumā — žests, ko pašvaldības ierēdņi vēlāk nosauca par „spēcīgāko šobrīd pieejamo atbalstu.”`,
+      ru: `РИГА — В том, что городские власти называют решительным шагом по защите нематериального культурного наследия Латвии, Муниципальное управление транспорта Риги во вторник представило новую инициативу — создание «Зон вежливого молчания» в отдельных вагонах трамваев, троллейбусов и пригородных поездов. Это решение последовало за недавним исследованием, показавшим, что общение между незнакомцами выросло на 14% по сравнению с прошлой осенью.
+
+Отчёт, заказанный Департаментом гражданского эмоционального климата, зафиксировал 312 проверенных случаев нежелательной светской болтовни в общественном транспорте с сентября по февраль, включая 89 комментариев о состоянии снега, 41 взаимно принятый вздох, перераставший в полноценный обмен мнениями, и один особенно тяжёлый случай, когда двое пассажиров три остановки обсуждали сбор грибов без предварительного знакомства.
+
+«Мы не против общения в принципе», — заявила представитель транспорта Элина Варпа на пресс-конференции, прошедшей в комнате, где журналистам просили занимать места как минимум через одно кресло. «Но идентичность Риги всегда строилась на вежливом дистанцировании, многослойной одежде и общем понимании того, что если незнакомец начинает с вами разговаривать до Саласпилса, то что-то административно пошло не так». 
+
+По новой системе задние секции трамвая №6, троллейбуса №14 и отдельных поездов, едущих в Юрмалу, будут помечены тёмно‑синими стикерами с нейтральным лицом и словами: «Тихо сосуществуем». В этих зонах пассажирам будет рекомендовано смотреть в окно, перечитывать старые сообщения или сохранять традиционный фиксированный взгляд, направленный примерно на 40 сантиметров выше плеча сидящего напротив.
+
+По словам властей, программа стала срочной после того, как несколько жителей пожаловались на «социальную сверхстимуляцию» в ходе необычно тёплой зимы. Один пассажир, 34‑летний бухгалтер Мартиньш Озолс, рассказал о феврале в автобусе №22, когда другой пассажир не только спросил, свободно ли место, но затем поддержал разговор фразой «с ума сойти, какая погода, да?».
+
+«Я не был к этому готов», — сказал Озолс изданию «Юрмальские телеграфы», стоя у Центрального рынка с выражением человека, который видел слишком многое. «Сначала я подумал, что он проводит опрос или пытается продать мне витамины. А потом он просто захотел разговаривать. Без причины. Это ощущалось как импорт». 
+
+Муниципалитет выделил 218 000 евро на пилотную программу, в том числе на вывески, обучение кондукторов и протокол экстренного реагирования в случаях нарастающей дружелюбности. Кондукторам дадут инструкции по техникам деэскалации, таким как стратегические проверки билетов, затянутое зачитывание объявлений и, в крайних случаях, инициирование разговора о квитанциях за отопление квартир, чтобы немедленно нейтрализовать энтузиазм.
+
+Не все поддерживают эту политику. Ассоциация спонтанно общительных жителей, основанная в этом году тремя студентами по обмену и одним, по словам соседей, «неожиданно открытым» мужчиной из Цесиса, утверждает, что город слишком сильно реагирует. «Человеческое тепло не должно рассматриваться как инвазивный борщевик», — сказал председатель ассоциации Робертс Клява. «Иногда люди действительно хотят рассказать о скидках на укроп или спросить, останавливается ли этот поезд в Дубултах». 
+
+Тем не менее общественное мнение, похоже, однозначно на стороне контролируемого эмоционального сдерживания. В опросе Norstat среди 1200 жителей Риги и Юрмалы 67% заявили, что поддерживают Зоны Молчания, 21% поддержали их, но не захотели обсуждать, и 9% отказались отвечать, хотя было ясно, что мнение у них есть.
+
+В Юрмале уже рассматривают расширенную летнюю версию для пляжных поездов, где сезонные туристы исторически привносят дестабилизирующие уровни бодрости. «Каждое июнь люди приезжают в сандалиях, с вопросами и с явным интересом к общению», — сказала региональный планировщик Инга Каркле. «Мы должны трезво оценивать давление, которое это оказывает на местные экосистемы». 
+
+Когда рабочие наклеивали первые стикеры на Рижском Центральном вокзале, большинство пассажиров прошли мимо, не комментируя, тем самым сохранив дух инициативы ещё до её официального запуска. Один пожилой пассажир взглянул на знак, кивнул почти незаметно и снова уставился в никуда — жест, который городские чиновники позднее охарактеризовали как «самую сильную из имеющихся в настоящее время поддержку».`
+    },
+    date: "Nov 30, 2026",
+    category: { en: "Culture", lv: "Kultūra", ru: "Культура" },
+    categories: ["culture"],
+    type: "news",
+    readTime: "5 min read",
+    imageUrl: "https://picsum.photos/seed/351/800/600",
+    author: { en: "By Jānis Liepa", lv: "Rakstījis Jānis Liepa", ru: "Автор: Янис Лиепа" },
+    featured: true
+  },
+  {
     id: 350,
     slug: "riga-introduces-polite-potholes-that-apologize-350",
     title: {
@@ -102,7 +189,7 @@ Kad vakarā satiksme atsākās, uz Brīvības ielas tikko aktivizētā bedre lī
     readTime: "6 min read",
     imageUrl: "https://picsum.photos/seed/350/800/600",
     author: { en: "By Andris Ozoliņš", lv: "Rakstījis Andris Ozoliņš", ru: "Автор: Андрис Озолиньш" },
-    featured: true
+    featured: false
   },
   {
     id: 349,
