@@ -18,6 +18,105 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: 352,
+    slug: "riga-introduces-official-municipal-sigh-to-352",
+    title: {
+      en: "Riga Introduces Official Municipal Sigh To Replace Car Horns In City Centre",
+      lv: "Rīga ievieš oficiālu pašvaldības nopūtu, kas aizstās auto klaksonus pilsētas centrā",
+      ru: "Рига вводит официальный муниципальный вздох вместо автомобильных гудков в центре города"
+    },
+    excerpt: {
+      en: "In an effort to reduce noise pollution and preserve the capital’s distinct emotional heritage, Riga City Council has approved a pilot program allowing drivers to express traffic-related frustration through one standardized, government-certified sigh. Officials say the move could cut horn use by 78% while increasing civic melancholy efficiency.",
+      lv: "Lai samazinātu trokšņu piesārņojumu un saglabātu galvaspilsētas īpašo emocionālo mantojumu, Rīgas dome apstiprinājusi pilotprogrammu, kas ļaus autovadītājiem izpaust satiksmes saistītas frustrācijas ar vienu standartizētu, valsts sertificētu nopūtu. Ierēdņi apgalvo, ka solis var samazināt klaksonu lietošanu par 78% un vienlaikus palielināt pilsoniskās melanholijas efektivitāti.",
+      ru: "Стремясь сократить шумовое загрязнение и сохранить особое эмоциональное наследие столицы, Рижская дума утвердила пилотную программу, позволяющую водителям выражать дорожное раздражение единым стандартизованным, государственно сертифицированным вздохом. По словам чиновников, это может сократить использование гудков на 78% и повысить эффективность гражданской меланхолии."
+    },
+    fullContent: {
+      en: `RIGA — Beginning next Monday, motorists entering central Riga will be required to replace unnecessary horn use with what city officials are calling the “Unified Civic Exhalation,” a municipally approved sigh designed to communicate impatience, resignation, disappointment, and low-grade spiritual fatigue without exceeding EU acoustic thresholds.
+
+The program, passed late Tuesday in a 38–19 council vote, is part of a wider initiative titled Quiet Streets, Heavy Hearts, which aims to reduce urban noise while “respecting the longstanding regional right to be visibly and audibly tired,” according to official documents.
+
+Under the new rules, drivers stopped behind delivery vans, confused tourists, tram crossings, or other drivers attempting left turns with existential uncertainty must lower their window and emit a sigh lasting between 1.8 and 3.4 seconds. The sound should begin with subtle disbelief, peak in administrative despair, and end with a faint acceptance that nothing will improve before spring.
+
+Deputy Chairwoman for Mobility and Temperament Ilze Bērziņa said the city spent 14 months developing the standard in consultation with traffic engineers, folklorists, and “three uncles from Purvciems who have not experienced joy since 1998.”
+
+“We did not want just any sigh,” Bērziņa told reporters while demonstrating an approved medium-frustration exhalation outside City Hall. “A horn is chaotic. A proper sigh is informative. It tells others, ‘I object, but I also understand the futility of objection.’ That is the foundation of urban coexistence in Riga.”
+
+The municipality has published a 62-page guidance manual featuring waveform examples and common use cases. Appendix B distinguishes the short, dry sigh appropriate for someone occupying two parking spaces from the more sustained, chest-led sigh reserved for a driver who stops in the middle of Barona Street to debate navigation instructions with a passenger.
+
+The pilot will initially cover Brīvības, Tērbatas, and several streets in the Old Town, where horns have increasingly clashed with what the Culture Ministry recently classified as “heritage-level ambient irritation.” Sensors installed at 14 intersections will measure compliance by analyzing exhalation depth, rhythm, and emotional sincerity.
+
+According to data from the Riga Transport Acoustics Unit, 43% of horn use in the city last year was “not strictly necessary,” while 31% was identified as “performative.” Another 12% came from wedding convoys, which officials admitted remain beyond regulation “for reasons of self-preservation.”
+
+Reaction among residents has been mixed. Taxi driver Guntars Lācis, 52, said he welcomed the change. “I already sigh professionally,” he said from behind the wheel near the Central Market. “Now finally it has legal status. Yesterday a man blocked the lane to buy one coffee bean from an artisanal kiosk. Before, I would honk. Under the new system, I can release one state-approved breath and move on.”
+
+Not everyone is convinced. The Latvian Association of Assertive Motorists warned that mandatory sighing could create ambiguity during high-pressure situations. “What if my sigh is interpreted as mild inconvenience when I mean complete moral condemnation?” asked board member Edgars Rozenbergs. “The city is asking a lot from the diaphragm.”
+
+Still, early tests appear promising. In a closed simulation at a municipal training facility in Ķengarags, 86 volunteer drivers navigated a recreated Riga intersection featuring roadworks, a cyclist in reflective trousers, a luxury SUV parked across a tram line, and one man carrying a Christmas tree in April. Officials reported a 73% reduction in horn use and a measurable increase in mutual emotional recognition.
+
+If successful, the policy may expand to pedestrian environments. Jurmala is already exploring a beach-compatible version for passive-aggressively acknowledging someone placing a towel too close to yours despite 24 kilometers of available coastline.
+
+At press time, city planners were also considering a premium permit that would allow residents to upgrade from the standard sigh to a deeply disappointed head shake, though only after completing a certified weekend course.`,
+      lv: `RĪGA — Sākot no nākamās pirmdienas, autovadītāji, kas iebrauc Rīgas centrā, būs spiesti aizstāt nevajadzīgu klaksonu lietošanu ar to, ko pilsētas amatpersonas dēvē par "Vienoto pilsonisko izelpu" — pašvaldības apstiprinātu nopūtu, kas paredzēta, lai izteiktu neapmierinātību, piekāpšanos, vilšanos un zemas intensitātes gara nogurumu, nepārsniedzot ES akustiskās normas.
+
+Programmu, kas otrdien vēlu pieņemta ar 38 pret 19 balsojumu domē, iekļauj plašākā iniciatīvā "Klusas ielas, smagas sirdis", kuras mērķis ir mazināt pilsētas trokšņus, vienlaikus "ievērojot sen pastāvošas reģionālas tiesības būt redzami un dzirdami nogurušiem," teikts oficiālajos dokumentos.
+
+Saskaņā ar jaunajiem noteikumiem autovadītājiem, kas apstājušies aiz piegādes furgoniem, apjukušiem tūristiem, tramvaja šķērsojumiem vai citiem vadītājiem, kuri kreiso pagriezienu mēģina izpildīt ar eksistenciālu neziņu, jānolaidina logs un jāizpūš nopūta, kas ilgst no 1,8 līdz 3,4 sekundēm. Skaņai jāsākas ar smalku neticību, sasniegt administratīvu bezcerību un noslēgties ar vāju pieņemšanu, ka līdz pavasarim nekas nemainīsies.
+
+Mobitātes un temperamentu vietniece Ilze Bērziņa sacīja, ka pilsēta 14 mēnešus izstrādājusi standartu, konsultējoties ar satiksmes inženieriem, folkloristiem un "trīs onkuļiem no Purvciema, kuri nav izbaudījuši prieku kopš 1998. gada."
+
+"Mēs negribējām jebkādu nopūtu," Bērziņa žurnālistiem teica, demonstrējot pie Doma ārpusē apstiprinātu vidējas frustrācijas izelpu. "Klaksons ir haotisks. Pareiza nopūta ir informatīva. Tā citiem saka: 'es sūdzos, bet es arī saprotu, ka sūdzēšanās ir bezjēdzīga.' Tas ir Rīgas pilsētas līdzāspastāvēšanas pamats."
+
+Pašvaldība publicējusi 62 lappušu vadlīniju rokasgrāmatu ar viļņu formu piemēriem un biežiem lietošanas gadījumiem. B pielikums atšķir īso, sauso nopūtu, kas piemērota kādam, kurš aizņem divas autostāvvietas, no ilgākas krūšu vadītas izelpas, kas paredzēta vadītājam, kurš apstājas Barona ielas vidū, lai ar pasažieri debatētu par navigācijas norādījumiem.
+
+Pilotprojekts sākotnēji aptvers Brīvības, Tērbatas un vairākas Vecrīgas ielas, kur klaksonu lietošana arvien vairāk konfliktē ar to, ko Kultūras ministrija nesen klasificējusi kā "mantojuma līmeņa apkārtējo kairinājumu." 14 krustojumos uzstādītie sensori mērīs atbilstību, analizējot izelpas dziļumu, ritmu un emocionālo patiesumu.
+
+Saskaņā ar Rīgas transporta akustikas vienības datiem pagājušajā gadā 43% klaksonu lietojuma pilsētā bija "nepilnīgi nepieciešams", kamēr 31% tika identificēts kā "performatīvs." Vēl 12% veidoja kāzu konvoji, kurus amatpersonas atzina par ārpus regulējuma "pašaizsardzības apsvērumu dēļ."
+
+Iedzīvotāju reakcija bijusi jaukta. Takšofors Guntars Lācis, 52, sacīja, ka izmaiņas sveic. "Es jau profesionāli nopūšos," viņš teica no stūres pie Centrāltirgus. "Tagad beidzot tam ir juridisks statuss. Vakar kāds vīrs aizslēdza joslu, lai no amatnieku kioska nopirktu vienu kafijas pupiņu. Agrāk es būtu uzsitis klaksonu. Saskaņā ar jauno sistēmu es varu izlaist vienu valsts apstiprinātu elpu un braukt tālāk."
+
+Ne visi ir pārliecināti. Latvijas Asseritīvo Vadītāju Asociācija brīdināja, ka obligāta nopūta var radīt neskaidrību augsta spiediena situācijās. "Kas ja mana nopūta tiks interpretēta kā neliela neērtība, kad es domāju pilnīgu morālu nosodījumu?" vaicāja valdes loceklis Edgars Rozenbergs. "Pilsēta prasa daudz no diafragmas."
+
+Tomēr agrīnie testi izskatās solīgi. Slēgtā simulācijā pašvaldības apmācību centrā Ķengaragā 86 brīvprātīgie vadītāji izbrauca rekonstruētu Rīgas krustojumu ar ceļa remontu, velosipēdistu spoguļbiksēs, luksusa apvidus auto, kas novietots pāri tramvaja sliedei, un vienu vīrieti, kas aprīlī nesa Ziemassvētku egli. Amatpersonas ziņoja par 73% klaksonu lietošanas samazinājumu un izmērāmu savstarpējas emocionālās atpazīšanas pieaugumu.
+
+Ja tas izrādīsies veiksmīgi, politika var paplašināties uz gājēju zonām. Jūrmala jau izskata pludmalei piemērotu versiju, lai pasīvi-agresīvi atzīmētu kādu, kurš saliek dvieli pārāk tuvu tavējam, neraugoties uz 24 kilometru pieejamo krasta līniju.
+
+Pēdējā brīdī pilsētplānotāji arī izskatīja iespēju ieviest premium atļauju, kas ļautu iedzīvotājiem uzlabot no standarta nopūtas uz dziļi viltu galvas kratīšanu, taču tikai pēc sertificēta nedēļas nogales kursa pabeigšanas.`,
+      ru: `РИГА — Начиная со следующего понедельника, водителям, въезжающим в центральную часть Риги, будет предписано заменять ненужное использование гудка тем, что городские власти называют «Унифицированным гражданским выдохом» — муниципально одобренным вздохом, предназначенным для передачи нетерпения, смирения, разочарования и лёгкой духовной усталости без превышения акустических порогов ЕС.
+
+Программа, принятая поздно во вторник голосованием совета — 38 против 19, — является частью более широкой инициативы под названием «Тихие улицы, тяжёлые сердца», цель которой — уменьшить городской шум при одновременном «соблюдении многолетнего регионального права выглядеть и слышаться уставшими», говорится в официальных документах.
+
+По новым правилам, водители, остановившиеся за фургоном доставки, растерянными туристами, на трамвайных переездах или за другими водителями, сомневающимися при повороте налево с экзистенциальной неуверенностью, должны опустить стекло и испустить вздох продолжительностью от 1,8 до 3,4 секунды. Звук должен начинаться с лёгкого недоверия, достигать пика в административном отчаянии и заканчиваться тихим принятием того, что до весны ничего не изменится.
+
+Заместитель председателя по мобильности и темпераменту Ilze Bērziņa заявила, что город целых 14 месяцев разрабатывал стандарт в консультации с дорожными инженерами, фольклористами и «тремя дядьками из Пурвциемса, не знающими радости с 1998 года». 
+
+«Мы не хотели просто какого‑то вздоха», — сказала Bērziņa репортёрам, демонстрируя одобренный средне‑фрустрированный выдох у здания мэрии. «Гудок — это хаос. Правильный вздох информативен. Он говорит другим: „Я возражаю, но также понимаю бессмысленность возражения“. Это и есть основа городского сосуществования в Риге». 
+
+Муниципалитет опубликовал 62‑страничное руководство с примерами форм волны и типичными сценариями использования. В Приложении B различается короткий сухой вздох, уместный для человека, занимающего два парковочных места, и более продолжительный, грудной вздох, предназначенный для водителя, остановившегося посреди улицы Барона, чтобы обсуждать навигацию с пассажиром.
+
+Пилотный проект первоначально охватит улицы Brīvības, Tērbatas и несколько улиц Старого города, где звуки гудков всё чаще конфликтуют с тем, что Министерство культуры недавно классифицировало как «наследственный уровень фонового раздражения». Датчики, установленные на 14 перекрёстках, будут измерять соблюдение, анализируя глубину выдоха, ритм и эмоциональную искренность.
+
+По данным Отдела транспортной акустики Риги, 43% использования гудков в городе в прошлом году было «не строго необходимым», а 31% — «перформативным». Ещё 12% приходилось на свадебные кортежи, которые, по признанию чиновников, остаются вне регулирования «по причинам самосохранения». 
+
+Реакция жителей оказалась смешанной. Таксист Гунтарс Лāцис, 52 года, сказал, что приветствует перемены. «Я уже профессионально вздыхаю», — сказал он за рулём недалеко от Центрального рынка. «Теперь у этого наконец статус закона. Вчера мужчина перегородил полосу, чтобы купить одно кофейное зерно в арт‑киоске. Раньше я бы посигналил. По новой системе я могу выпустить один государственно одобренный выдох и поехать дальше». 
+
+Не все убеждены. Латвийская ассоциация напористых автомобилистов предупредила, что обязательное вздыхание может породить неоднозначность в ситуациях высокого давления. «Что если мой вздох будут воспринимать как лёгкое недовольство, когда я имею в виду полное моральное осуждение?» — спросил член правления Edgars Rozenbergs. «Город просит от диафрагмы многого». 
+
+Тем не менее ранние тесты выглядят обнадёживающе. В закрытом симуляционном эксперименте на муниципальной тренировочной базе в Кенгарагсе 86 добровольцев‑водителей преодолевали воссозданный рижский перекрёсток с дорожными работами, велосипедистом в светоотражающих штанах, роскошным внедорожником, припаркованным поперёк трамвайных путей, и одним мужчиной, несущим ёлку в апреле. Чиновники сообщили о 73% сокращении использования гудков и о заметном росте взаимного эмоционального распознавания.
+
+Если пилот увенчается успехом, политика может быть расширена на пешеходные зоны. Юрмала уже рассматривает пляжную версию, совместимую с пассивно‑агрессивным признанием того, что кто‑то положил полотенце слишком близко к вашему, несмотря на 24 километра доступного побережья.
+
+На момент выхода материала городские планировщики также обсуждали возможность премиум‑разрешения, которое позволило бы жильцам перейти от стандартного вздоха к глубоко разочарованному покачиванию головой, но только после прохождения сертифицированного уикенд‑курса.`
+    },
+    date: "Dec 2, 2026",
+    category: { en: "Politics", lv: "Politika", ru: "Политика" },
+    categories: ["politics"],
+    type: "news",
+    readTime: "5 min read",
+    imageUrl: "https://picsum.photos/seed/352/800/600",
+    author: { en: "By Jānis Liepa", lv: "Rakstījis Jānis Liepa", ru: "Автор: Янис Лиепа" },
+    featured: true
+  },
+  {
     id: 351,
     slug: "riga-introduces-polite-silence-zones-on-351",
     title: {
@@ -102,7 +201,7 @@ Kamēr darbinieki uzstādīja pirmās uzlīmes Rīgas Centrālajā stacijā, lie
     readTime: "5 min read",
     imageUrl: "https://picsum.photos/seed/351/800/600",
     author: { en: "By Jānis Liepa", lv: "Rakstījis Jānis Liepa", ru: "Автор: Янис Лиепа" },
-    featured: true
+    featured: false
   },
   {
     id: 350,
