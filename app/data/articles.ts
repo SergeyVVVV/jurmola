@@ -18,6 +18,99 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: 353,
+    slug: "jrmala-introduces-quiet-surge-pricing-to",
+    title: {
+      en: "Jūrmala Introduces ‘Quiet Surge Pricing’ to Manage Dangerous Weekend Levels of Relaxation",
+      lv: "Jūrmala ievieš «klusuma pieauguma cenas», lai regulētu bīstami augstu nedēļas nogales relaksācijas līmeni",
+      ru: "Юрмала вводит «тихой прайсинг», чтобы справляться с опасно высоким уровнем расслабления по выходным"
+    },
+    excerpt: {
+      en: "Facing what officials describe as an unsustainable spike in peacefulness every Saturday between 11:00 and 16:30, Jūrmala has approved a dynamic pricing system that charges visitors more during peak tranquility. City leaders say the measure is necessary to protect fragile dunes, local infrastructure, and the municipality’s reputation as a place where nothing urgent should ever happen.",
+      lv: "Saskaroties ar to, ko amatpersonas sauc par neudzelīgu mierīguma pieaugumu katru sestdienu no pulksten 11:00 līdz 16:30, Jūrmala ir apstiprinājusi dinamisku cenu sistēmu, kas no apmeklētājiem iekasē vairāk laikā, kad klusums ir visaugstākais. Pilsētas vadība saka, ka pasākums nepieciešams, lai pasargātu trauslās kāpas, vietējo infrastruktūru un pašvaldības reputāciju kā vietu, kur nekad nedrīkst notikt nekas steidzams.",
+      ru: "Столкнувшись, по словам чиновников, с неустойчивым всплеском умиротворённости каждую субботу с 11:00 до 16:30, Юрмала утвердила систему динамического ценообразования, которая взимает с посетителей больше в периоды пикового спокойствия. Городские власти заявляют, что мера необходима для защиты хрупких дюн, местной инфраструктуры и репутации муниципалитета как места, где ничего срочного никогда не должно происходить."
+    },
+    fullContent: {
+      en: `JŪRMALA — In a move municipal leaders are calling “bold, data-driven, and spiritually expensive,” the Jūrmala City Council voted Tuesday to launch Latvia’s first Quiet Surge Pricing system, a seasonal fee model designed to discourage excessive enjoyment of sea air during the city’s most dangerously calm hours.
+
+Beginning 1 June, visitors entering the resort area between Dubulti and Vaivari during designated “premium stillness intervals” will be charged a variable Environmental Silence Adjustment Fee ranging from €3.50 to €18, depending on humidity, dune pressure, and the number of linen shirts visible at train stations.
+
+According to a 47-page municipal report titled Strategic Peace Capacity 2030, Jūrmala experienced a 14.8% increase last summer in what planners termed “unmanaged loafing,” defined as any stationary human presence lasting longer than 22 minutes near pine trees without a visible errand. The report warns that, if left unchecked, the city could exceed its annual relaxation quota by 2027.
+
+“We are not punishing rest,” Deputy Executive Director for Coastal Rhythm Affairs Ilze Mežmale said at a press briefing held on a low wooden terrace. “We are simply asking people to relax responsibly, at a price point that reflects real market demand for silence. On some Saturdays, the serenity is frankly unsustainable.”
+
+Under the system, beachgoers will receive push notifications through the new Jūrmala app, Mierīgi™, alerting them when calmness reaches elevated levels. Last weekend’s pilot test issued a Level Orange advisory in Majori after acoustic sensors detected 63 consecutive seconds without a scooter, construction drill, or emotionally charged podcast.
+
+The municipality says revenue from Quiet Surge Pricing will fund dune restoration, upgraded bicycle racks, and a team of seasonal Peace Wardens tasked with gently dispersing clusters of over-settled sunbathers. Officials also confirmed the purchase of two electric buggies for what procurement documents describe as “rapid-response hammock situations.”
+
+Local businesses have reacted with cautious support. “At first I thought it was ridiculous,” said café owner Artūrs Grava, whose seaside espresso bar charges €5.80 for what the menu calls a Conceptual Cappuccino. “But when fifteen people sat for three hours sharing one slice of medus kūka and staring at the Gulf like philosophers, I realized the city has a point. Calm must have boundaries.”
+
+Not everyone is convinced. Riga resident and frequent day-tripper Lelde Ozoliņa called the fee discriminatory against ordinary Latvians seeking affordable stillness. “Now even doing absolutely nothing has become a luxury product,” she said while folding a windbreaker with visible disappointment. “Soon there’ll be business class dunes and an economy sunset.”
+
+Opposition councillors proposed a compromise that would exempt seniors, schoolchildren, and anyone carrying a thermos of coffee from home, but the amendment failed after coalition members argued that thermoses already distort the leisure market.
+
+Tourism analysts say the policy could inspire similar measures across the region. Pärnu is reportedly studying Off-Peak Nostalgia discounts, while a planning committee in Palanga has commissioned a feasibility study into regulating aggressive amber collecting.
+
+Jūrmala officials insist the city remains welcoming to all, provided they schedule their inner peace strategically. “There are still many affordable opportunities to unwind,” Mežmale noted. “For example, Tuesdays in October are practically free.”
+
+By late afternoon, news of the measure had spread across Latvia, prompting a brief but intense public debate over whether serenity should belong to everyone or only to those prepared to validate parking, buy mineral water, and accept that the Baltic concept of leisure has finally entered its monetized phase.`,
+      lv: `JŪRMALA — Pāreja, ko pašvaldības vadītāji dēvē par "drosmīgu, datu vadītu un garīgi dārgu", — Jūrmalas pilsētas dome otrdien nobalsoja par Latvijas pirmās Klusuma pieauguma cenu sistēmas (Quiet Surge Pricing) ieviešanu — sezonālu maksas modeli, kas paredzēts, lai atturētu no pārmērīgas jūras gaisa baudīšanas pilsētas bīstami mierīgākajos stundas posmos.
+
+No 1. jūnija apmeklētājiem, kas iekļūst kūrorta zonā starp Dubultiem un Vaivariem noteiktajos "premium klusuma intervālos", tiks iekasēta mainīga Vides klusuma pielāgošanas maksa no €3,50 līdz €18, atkarībā no mitruma, kāpu spiediena un uz dzelzceļa stacijām redzamo lina kreklu skaita.
+
+Saskaņā ar 47 lappušu pašvaldības ziņojumu "Strategiskās miera jaudas 2030", pagājušajā vasarā Jūrmala piedzīvojusi 14,8% pieaugumu tam, ko plānotāji nosaukuši par "nekontrolētu kavēšanos" — definētu kā jebkādu nekustīgu cilvēka klātbūtni ilgāk par 22 minūtēm priežu tuvumā bez redzama iegansta. Ziņojums brīdina, ka, ja netiks iejaukties, pilsēta varētu pārsniegt savu gada relaksācijas kvotu jau 2027. gadā.
+
+"Mēs nemetām soda sankcijas pār atpūtu," preses brīfingā uz zemas koka terases teica piejūras ritma lietu vietniece izpilddirektorei Ilze Mežmale. "Mēs vienkārši lūdzam cilvēkiem atpūsties atbildīgi, par cenu, kas atspoguļo reālu tirgus pieprasījumu pēc klusuma. Dažās sestdienās šis miers, atklāti sakot, nav ilgtspējīgs."
+
+Sistēmas ietvaros pludmales apmeklētāji saņems push paziņojumus caur jauno Jūrmala lietotni Mierīgi™ ar brīdinājumiem, kad klusuma līmenis sasniedz paaugstinātu pakāpi. Pagājušās nedēļas nogalē testa režīmā Majoriem tika izsludināts oranžs brīdinājums, kad akustiskie sensori konstatēja 63 nepārtrauktas sekundes bez skūtera, būvdarbu urbis vai emocionāli uzlādēta podkāsta.
+
+Pašvaldība norāda, ka ieņēmumi no Klusuma pieauguma cenām tiks ieguldīti kāpu atjaunošanā, modernizētos velosipēdu stāvvietu stiprinājumos un sezonas Miera sargu komandā, kuras uzdevums būs maigi izkliedēt pārlieku sakoncentrētās sauļotāju grupas. Amatpersonas arī apstiprināja divu elektrisko buggiju iegādi tam, ko iepirkuma dokumenti apraksta kā "ātras reaģēšanas hamaka situāciju" risināšanai.
+
+Vietējie uzņēmēji reaģējuši piesardzīgi atbalstoši. "Sākumā domāju, ka tas ir absurdi," sacīja kafejnīcas īpašnieks Artūrs Grava, kura piejūras espresso bārs iekasē €5,80 par to, ko ēdienkartē sauc par Konceptuālo kapučīno. "Bet, kad piecpadsmit cilvēki trīs stundas sēdēja, dalījās vienā medus kūkas šķēlītē un skatījās uz Rīgas jūras līci kā filozofi, es sapratu — pilsētai ir taisnība. Mieram jābūt ar robežām."
+
+Ne visi ir pārliecināti. Rīgā dzīvojošā un bieža dienas braucēja Lelde Ozoliņa nosauca maksu par diskriminējošu pret parastajiem latviešiem, kas meklē pieejamu klusumu. "Tagad pat absolūti neko nedarīt kļuvis par luksusa preci," viņa sacīja, salokot vējjaku ar redzamu vīlušanos. "Drīz būs biznesa klases kāpas un ekonomiskās klases saulriets."
+
+Oppozīcijas domnieki rosināja kompromisu, kas atbrīvotu seniorus, skolēnus un ikvienu ar mājās paņemtu termokrūzi kafijas no maksas, taču grozījums izgāzās pēc koalīcijas biedru argumentiem, ka termosi jau izkropļo atpūtas tirgu.
+
+Tūrisma analītiķi saka, ka politika var iedvesmot līdzīgus pasākumus reģionā. Ziņots, ka Pērnu izskata "off-peak nostalgijas" atlaides, kamēr Palangas plānošanas komiteja pasūtījusi pētījumu par agresīvas dzintara vākšanas regulēšanas iespējamību.
+
+Jūrmalas amatpersonas uzsver, ka pilsēta paliek viesmīlīga pret visiem, ja tikai viņi stratēģiski ieplāno savu iekšējo mieru. "Joprojām ir daudz pieejamu iespēju atpūsties," piebilda Mežmale. "Piemēram, oktobra otrdienas ir praktiski bez maksas."
+
+Vēlā pēcpusdienā ziņa par pasākumu izplatījās visā Latvijā, izraisot īsu, bet sīvu publisku diskusiju par to, vai miers ir jāpiešķir visiem vai tikai tiem, kas gatavi apmaksāt stāvvietu, iegādāties minerālūdeni un piekrist, ka Baltijas brīvā laika koncepts beidzot pārgājis uz monetizētu posmu.`,
+      ru: `ЮРМАЛА — В шаге, который муниципальные власти называют «смелым, основанным на данных и духовно дорогим», Городской совет Юрмалы во вторник проголосовал за запуск первой в Латвии системы Quiet Surge Pricing — сезонной модели сборов, призванной отговаривать от чрезмерного наслаждения морским воздухом в самые опасно спокойные часы города.
+
+Начиная с 1 июня посетителям, входящим в курортную зону между Дубулти и Вайвари в назначенные «интервалы премиальной тишины», будет начисляться переменный Корректировочный сбор за экологическую тишину в диапазоне от €3,50 до €18, в зависимости от влажности, давления на дюны и количества видимых льняных рубашек на вокзалах.
+
+Согласно 47‑страничному муниципальному докладу под названием «Стратегическая ёмкость спокойствия 2030», прошлым летом в Юрмале зафиксирован рост «неуправляемого безделья» на 14,8% — так планировщики охарактеризовали любое неподвижное человеческое присутствие дольше 22 минут возле сосен без видимой цели. В докладе предупреждается, что если ничего не предпринимать, город может превысить свою годовую квоту расслабления к 2027 году.
+
+«Мы не наказываем отдых», — сказала на брифинге на низкой деревянной террасе заместитель исполнительного директора по прибрежному ритму Илзе Межмале. «Мы просто просим людей расслабляться ответственно, по цене, которая отражает реальный рыночный спрос на тишину. По некоторым субботам умиротворение откровенно неустойчиво». 
+
+По этой системе пляжникам будут приходить push‑уведомления через новое приложение Юрмалы, Mierīgi™, оповещающие их о том, что спокойствие достигло повышенного уровня. В минувшие выходные в ходе пилотного теста в Майори было выпущено предупреждение «оранжевого уровня» после того, как акустические датчики зафиксировали 63 секунды подряд без скутера, строительной дрели или эмоционально заряженного подкаста.
+
+Муниципалитет заявляет, что выручка от Quiet Surge Pricing пойдёт на восстановление дюн, модернизацию велопарковок и на сезонную команду Стражей покоя, задача которых — деликатно рассредоточивать скопления чрезмерно устроившихся загорателей. Чиновники также подтвердили закупку двух электрических багги для того, что в документах по закупкам описано как «ситуации быстрого реагирования с гамаками». 
+
+Местный бизнес отнёсся к инициативе с осторожной поддержкой. «Сначала я думал, что это смешно», — признался владелец кафе Артурс Грава, в прибрежной эспрессо‑конторке которого за «концептуальное капучино» берут €5,80. «Но когда пятнадцать человек сидели три часа, делясь одним кусочком медового торта (medus kūka) и смотрели на Залив как философы, я понял — у города есть резон. Спокойствие должно иметь границы». 
+
+Не все убеждены. Жительница Риги и частая однодневная гостья Лельде Озолина назвала сбор дискриминационным по отношению к обычным латвийцам, ищущим доступную тишину. «Теперь даже абсолютное ничегонеделание стало предметом роскоши», — сказала она, складывая ветровку с видимым разочарованием. «Скоро будут дюны бизнес‑класса и закат эконом‑класса». 
+
+Оппозиционные депутаты предложили компромисс, по которому освобождались бы от платы пожилые, школьники и любой, кто несёт с собой термос с домашним кофе, но поправка провалилась после того, как члены коалиции возразили, что термосы уже искажают рынок отдыха.
+
+Туристические аналитики считают, что политика может вдохновить аналогичные меры в регионе. Сообщается, что Пярну изучает скидки «внепиковая ностальгия», а планировочный комитет в Паланге заказал технико‑экономическое исследование по поводу регулирования агрессивного сбора янтаря.
+
+Чиновники Юрмалы настаивают, что город остаётся гостеприимным для всех, при условии, что они стратегически распланируют своё внутреннее спокойствие. «Всё ещё много доступных возможностей расслабиться», — отметила Межмале. «Например, вторники в октябре практически бесплатны». 
+
+К позднему дню новость о мере разошлась по всей Латвии, вызвав короткую, но интенсивную общественную полемику о том, должно ли спокойствие принадлежать всем или только тем, кто готов подтвердить парковку, купить минеральную воду и признать, что балтийская концепция отдыха наконец вошла в стадию монетизации.`
+    },
+    date: "Dec 3, 2026",
+    category: { en: "Opinion", lv: "Viedoklis", ru: "Мнение" },
+    categories: ["opinion"],
+    type: "news",
+    readTime: "6 min read",
+    imageUrl: "https://picsum.photos/seed/353/800/600",
+    author: { en: "By Marina Ozola", lv: "Rakstījusi Marina Ozola", ru: "Автор: Марина Озола" },
+    featured: true
+  },
+  {
     id: 352,
     slug: "riga-introduces-official-municipal-sigh-to-352",
     title: {
@@ -114,7 +207,7 @@ Pēdējā brīdī pilsētplānotāji arī izskatīja iespēju ieviest premium at
     readTime: "5 min read",
     imageUrl: "https://picsum.photos/seed/352/800/600",
     author: { en: "By Jānis Liepa", lv: "Rakstījis Jānis Liepa", ru: "Автор: Янис Лиепа" },
-    featured: true
+    featured: false
   },
   {
     id: 351,
