@@ -18,6 +18,93 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: 354,
+    slug: "riga-introduces-silent-tram-car-for-354",
+    title: {
+      en: "Riga Introduces Silent Tram Car for Passengers Who Need to Rehearse Arguments Before Family Gatherings",
+      lv: "Rīga ievieš klusā tramvaja vagonu pasažieriem, kuriem jāiemēģina strīdi pirms ģimenes sanākšanām",
+      ru: "Рига вводит «тихий» трамвай для пассажиров, которым нужно репетировать семейные разборки"
+    },
+    excerpt: {
+      en: "City officials this week unveiled a pilot tram carriage designated exclusively for residents who wish to stare out the window and mentally prepare for passive-aggressive conversations with relatives. Transport planners say the initiative addresses a long-ignored commuter need during the dark season, when unresolved family disputes traditionally peak by 38%.",
+      lv: "Pilsētas vadība šonedēļ atklāja pilotvagonu, kas paredzēts tikai iedzīvotājiem, kuri vēlas klusām skatīties pa logu un garīgi sagatavoties pasīvi-agresīvām sarunām ar radiem. Satiksmes plānotāji saka, ka iniciatīva risina ilgstoši ignorētu pendleru vajadzību tumšajā sezonā, kad neatrisinātu ģimenes strīdu skaitlis tradicionāli pieaug par 38%.",
+      ru: "Городские власти на этой неделе презентовали пилотный вагон трамвая, предназначенный исключительно для жителей, желающих уставиться в окно и мысленно подготовиться к пассивно‑агрессивным разговорам с родственниками. Транспортники утверждают, что инициатива закрывает давно игнорируемую потребность пассажиров в тёмный сезон, когда неурегулированные семейные споры традиционно растут на 38%."
+    },
+    fullContent: {
+      en: `RIGA — In what municipal leaders are calling “a long-overdue investment in emotional infrastructure,” Rīgas Satiksme on Tuesday launched a new silent tram carriage reserved for passengers who need uninterrupted time to rehearse future arguments with parents, siblings, ex-partners, and one specific aunt who keeps asking when they will “finally do something sensible.”
+
+The pilot program, introduced on the 11th tram line between Mežaparks and Ausekļa iela, comes after a city survey found that 62% of Riga residents already use public transport to silently revisit conversations from 2017, while 41% prefer trams over buses because the rhythmic squealing of the rails “creates a more productive emotional atmosphere.”
+
+Under the new rules, passengers entering the carriage must agree to remain completely silent except for sighing, looking disappointed at their own reflection, or whispering highly polished opening lines such as, “No, I’m not upset, I just find it interesting that you said that.” The carriage also forbids phone calls, loud music, and any spontaneous display of cheerfulness before 9:30 a.m.
+
+“This is not merely transport. This is preparation,” said Rīgas Satiksme strategic mobility coordinator Ilze Kārkliņa, standing beside a laminated sign showing acceptable facial expressions ranging from Mild Resignation to Controlled Betrayal. “For years, residents have had to improvise these private rehearsals in mixed-use carriages, often next to tourists discussing architecture in a suspiciously upbeat manner. We are finally giving people the dignified silence they deserve.”
+
+According to the agency, the carriage’s interior has been specially designed for Baltic emotional conditions. Windows are cleaned just enough to permit meaningful staring. Seats are upholstered in a gray-blue fabric tested to withstand both winter coats and prolonged existential leaning. A soft recorded voice announces each stop in a tone experts described as “respectful, but not intrusive, like a neighbor who has seen too much.”
+
+Commuter response was immediate. By Wednesday morning, the carriage was operating at 93% capacity, with several passengers observed nodding to themselves after landing particularly effective internal rebuttals.
+
+“I got on at Brasa with only a vague sense of grievance,” said office administrator Renārs Ozoliņš, 34. “By the National Theatre stop, I had fully structured a seven-point response to my brother’s comments about my parking technique at Jāņi in 2022. Frankly, I arrived at work more centered, more articulate, and slightly angrier in a healthy way.”
+
+Others praised the practical features. “Usually I have to do this in my kitchen while boiling pelmeņi,” said Jugla resident and mother of two, Līga Feldmane. “Here, nobody interrupts you. Nobody says, ‘Maybe she didn’t mean it like that.’ Of course she meant it like that. Now I can prepare properly.”
+
+Not everyone is convinced. The Latvian Association of Extroverted Event Hosts warned that the tram may deepen what it called “an already unsustainable national surplus of well-organized internal monologues.” In a statement, the group argued that residents should instead be encouraged to “speak openly, preferably at somebody else’s summer house, after two beers and before the first person starts stacking plates aggressively.”
+
+City officials say they are already considering expanding the concept. Proposed additions include a “Post-Meeting Recovery Bus” for employees replaying one awkward sentence they said in front of management, and a Jurmala seasonal express carriage where passengers can practice telling houseguests that, no, they cannot simply ‘pop over’ every sunny weekend with three children and a borrowed dachshund.
+
+For now, transport planners consider the trial a success. As tram doors closed at Central Market on Thursday, one passenger adjusted her scarf, gazed into the middle distance, and silently mouthed the words, “That’s not what I said, and you know it.” Officials later confirmed this was exactly the kind of ridership outcome the city had hoped for.`,
+      lv: `RĪGA — To, ko pašvaldības vadītāji sauc par “ilgi gaidītu ieguldījumu emocionālajā infrastruktūrā”, otrdien Rīgas Satiksme atklāja jaunu klusā tramvaja vagonu, kas rezervēts pasažieriem, kuriem nepieciešama nekļūdīga klusuma stunda, lai iemēģinātu nākotnes strīdus ar vecākiem, brāļiem un māsām, bijušajiem partneriem un vienu konkrētu tanti, kas turpina jautāt, kad viņi beidzot “izdarīs kaut ko saprātīgu”.
+
+Pilotprogramma, kas ieviesta 11. tramvaja līnijā starp Mežaparku un Ausekļa ielu, seko pilsētas aptaujai, kurā konstatēts, ka 62% rīdzinieku jau izmanto sabiedrisko transportu, lai klusām atgrieztos 2017. gada sarunās, kamēr 41% dod priekšroku tramvajiem nevis autobusiem, jo sliežu ritmiskā čīkstēšana “radot produktīvāku emocionālo atmosfēru”.
+
+Saskaņā ar jaunajiem noteikumiem pasažieri, iekāpjot vagonā, piekrīt pilnīgi klusēt, izņemot nopūtas, vīlušas skatienus uz savu atspulgu vai čukstus ar labi izsmērētām atklāšanas frāzēm, piemēram: “Nē, es neesmu dusmīgs, man vienkārši šķiet interesanti, ka tu to teici.” Vagons arī aizliedz telefona zvanus, skaļu mūziku un jebkādu spontāru prieka izpausmi pirms pulksten 9:30.
+
+“Tas nav vienkārši transports. Tā ir sagatavošanās,” sacīja Rīgas Satiksmes stratēģiskās mobilitātes koordinatore Ilze Kārkliņa, stāvot blakus laminētam plakātam ar pieņemamu sejas izteiksmju skalu no ‘‘maigas padevības’’ līdz ‘‘kontrolētai nodevībai’’. “Gadiem ilgi iedzīvotāji bija spiesti improvizēt šīs privātās iemēģināšanas jaukta tipa vagonos, bieži blakus tūristiem, kas aizrautīgi diskutēja par arhitektūru aizdomīgi optimistiskā tonī. Mēs beidzot dodam cilvēkiem cienīgu klusumu, kāds viņiem pienākas.”
+
+Aģentūra ziņo, ka vagona interjers īpaši pielāgots Baltijas emocionālajiem apstākļiem. Logi nomazgāti tieši tik daudz, lai ļautu nozīmīgai skatīšanai. Sēdekļi apšūti pelēki zilā audumā, pārbaudīti, lai izturētu gan ziemas mēteļus, gan ilgstošu eksistenciālu pārdomu atbalstīšanu. Mīksta ierakstīta balss paziņo katru pieturu tonī, ko eksperti raksturojuši kā “cieņpilnu, bet neuzmācīgu, it kā kaimiņš, kas ir redzējis par daudz.”
+
+Reakcija no pendleriem bija tūlītēja. Trešdienas rītā vagons darbojās ar 93% noslogotību, vairākus pasažierus novērojot kā pašiem sev piekrītoši māj ar galvu pēc īpaši efektīvas iekšējās atbildes iznākšanas.
+
+“Es iekāpu Brasā ar tikai vāju sajūtu par pāridarījumu,” sacīja biroja administrātors Renārs Ozoliņš, 34 gadi. “Nacionālā teātra pieturā man bija pilnībā strukturēta septiņu punktu atbilde uz brāļa piezīmēm par manu stāvēšanas vietas izvēli Jāņos 2022. gadā. Godīgi sakot, ierados darbā centrētāks, skaidrāk izteikts un nedaudz dusmīgāks veselīgā veidā.”
+
+Citi slavēja praktiskos risinājumus. “Parasti man tas jāizdara virtuvē, kamēr vāru pelmeņus,” teica Juglas iedzīvotāja un divu bērnu māte Līga Feldmane. “Šeit tevi neviens netraucē. Neviens nepateiks: ‘Varbūt viņa to nedomāja tā.’ Protams, viņa to domāja tā. Tagad varu kārtīgi sagatavoties.”
+
+Ne visi ir pārliecināti. Latvijas Ekstrovertēto Pasākumu Vadītāju Asociācija brīdināja, ka tramvajs var padziļināt to, ko tā dēvēja par “jau tā neizturamu valsts labā organizētu iekšējo monologu pārpalikumu.” Paziņojumā grupa uzstāja, ka iedzīvotājiem drīzāk vajadzētu tikt mudināti runāt atklāti, labāk kāda cita vasarnīcā, pēc divām alus glāzēm un pirms pirmā cilvēka sāk agresīvi kārtot traukus.
+
+Pilsētas amatpersonas saka, ka jau apsver koncepcijas paplašināšanu. Piedāvātie papildinājumi ietver “pēcsanāksmes atveseļošanās autobusu” darbiniekiem, kas atspēlē vienu neveiklu frāzi, ko teikuši vadības priekšā, un Jūrmalas sezonālo ekspresvagonu, kur pasažieri var trenēt, kā pateikt viesiem: nē, jūs nevarat vienkārši “uzmesties ciemos” katru saulaino nedēļas nogali ar trim bērniem un aizlienētu takšu suni.
+
+Pašlaik satiksmes plānotāji uzskata izmēģinājumu par veiksmīgu. Kad ceturtdien Centrāltirgus pieturā tramvaja durvis aizvērās, viena pasažiere pieskārās šallēm, ieskatījās tālumā un bez skaņas izkoda vārdus: “Es tā nesaku, un tu to zini.” Amatpersonas vēlāk apstiprināja, ka tieši šāds pasažieru uzvedības rezultāts bija tas, ko pilsēta cerēja sasniegt.`,
+      ru: `РИГА — В том, что муниципальные лидеры называют «давно назревшим вкладом в эмоциональную инфраструктуру», Rīgas Satiksme во вторник запустила новый тихий вагон трамвая, зарезервированный для пассажиров, которым нужен не прерываемый временем перерыв, чтобы репетировать будущие споры с родителями, братьями и сестрами, бывшими партнёрами и одной конкретной тётей, которая всё время спрашивает, когда же они «наконец‑то займутся чем‑то разумным». 
+
+Пилотная программа, запущенная на 11‑й трамвайной линии между Медзапарком (Mežaparks) и улицей Аусекля (Ausekļa iela), появилась после городского опроса, показавшего, что 62% рижан уже используют общественный транспорт, чтобы молча переживать разговоры 2017 года, а 41% предпочитают трамваи автобусам, потому что ритмическое скрипение рельсов «создаёт более продуктивную эмоциональную атмосферу». 
+
+По новым правилам пассажиры, заходящие в вагон, обязуются сохранять полную тишину, за исключением вздохов, выражения разочарования в собственном отражении или шёпота отточенных вступительных фраз вроде: «Нет, я не обижаюсь, мне просто любопытно, что вы этим имели в виду». В вагоне также запрещены телефонные звонки, громкая музыка и любые спонтанные проявления радости до 9:30 утра. 
+
+«Это не просто транспорт. Это подготовка», — сказала координатор по стратегической мобильности Rīgas Satiksme Илзе Карклиня (Ilze Kārkliņa), стоя рядом с ламинированным знаком, на котором были изображены допустимые мимические выражения — от «Лёгкого Смирения» до «Контролируемого Предательства». «В течение многих лет жители вынуждены были импровизировать эти приватные репетиции в смешанных по назначению вагонах, часто рядом с туристами, подозрительно бодро обсуждающими архитектуру. Мы наконец даём людям достоинство тишины, которого они достойны». 
+
+По данным агентства, интерьер вагона специально адаптирован под балтийские эмоциональные условия. Окна вычищены ровно настолько, чтобы позволять осмысленное уставление в даль. Сиденья обтянуты серо‑голубой тканью, проверенной на стойкость к зимним пальто и продолжительному экзистенциальному опиранию. Мягкий закадровый голос объявляет каждую остановку тоном, который эксперты охарактеризовали как «уважительный, но не навязчивый, как сосед, который слишком многое видел». 
+
+Реакция пассажиров не заставила себя ждать. К утру среды вагон работал при 93% заполняемости, а у нескольких пассажиров наблюдали кивки самому себе после того, как им удалось сформулировать особенно убедительные внутренние возражения. 
+
+«Я сел на Браса с расплывчатым ощущением обиды», — рассказал офисный администратор Ренарс Озолиньш (Renārs Ozoliņš), 34 года. «К остановке у Национального театра у меня уже был выстроен семиточечный ответ на замечания брата о моей технике парковки на Яньских гуляниях (Jāņi) в 2022 году. Честно говоря, на работу я пришёл более собранным, более красноречивым и слегка злым — в здоровом смысле». 
+
+Другие похвалили практичные детали. «Обычно мне приходится делать это на кухне, пока варятся пельмени», — сказала жительница Юглы и мать двоих детей Лига Фельдмане. «Здесь тебя никто не прерывает. Никто не говорит: “Может, она так не имела в виду”. Конечно, она так и имела в виду. Теперь я могу подготовиться как следует». 
+
+Не все убеждены. Латвийская ассоциация экстравертированных ведущих мероприятий предупредила, что трамвай может углубить то, что они назвали «уже неустойчивым национальным избытком хорошо организованных внутренних монологов». В заявлении группа предложила поощрять вместо этого «откровенные разговоры, желательно на даче у кого‑то другого, после двух пива и до того, как кто‑нибудь начнёт агрессивно складывать тарелки». 
+
+Городские власти говорят, что уже рассматривают расширение концепции. Среди предложений — «автобус восстановления после собрания» для сотрудников, переигрывающих одну неловкую фразу, сказанную перед начальством, и сезонный экспресс в Юрмалу, где пассажиры могут потренироваться говорить гостям, что нет, им нельзя просто «заезжать в гости» каждое солнечное воскресенье с тремя детьми и одолженной таксой. 
+
+Пока что транспортники считают эксперимент успешным. Когда в четверг двери трамвая захлопнулись у Центрального рынка, одна пассажирка поправила шарф, уставилась в середину перспективы и молча произнесла губами: «Это не то, что я сказала, и ты это знаешь». Представители власти позже подтвердили, что именно такой исход пассажиропотока город надеялся получить.`
+    },
+    date: "Dec 4, 2026",
+    category: { en: "Culture", lv: "Kultūra", ru: "Культура" },
+    categories: ["culture"],
+    type: "news",
+    readTime: "8 min read",
+    imageUrl: "https://picsum.photos/seed/354/800/600",
+    author: { en: "By Marina Ozola", lv: "Rakstījusi Marina Ozola", ru: "Автор: Марина Озола" },
+    featured: true
+  },
+  {
     id: 353,
     slug: "jrmala-introduces-quiet-surge-pricing-to",
     title: {
@@ -108,7 +195,7 @@ Vēlā pēcpusdienā ziņa par pasākumu izplatījās visā Latvijā, izraisot �
     readTime: "6 min read",
     imageUrl: "https://picsum.photos/seed/353/800/600",
     author: { en: "By Marina Ozola", lv: "Rakstījusi Marina Ozola", ru: "Автор: Марина Озола" },
-    featured: true
+    featured: false
   },
   {
     id: 352,
