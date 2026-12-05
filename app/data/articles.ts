@@ -18,6 +18,97 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: 355,
+    slug: "riga-introduces-municipal-silence-tax-after-355",
+    title: {
+      en: "Riga Introduces Municipal Silence Tax After Residents Caught Enjoying 11 Consecutive Minutes Without Construction Noise",
+      lv: "Rīga ievieš pašvaldības Klusuma stabilizācijas nodevu pēc tam, kad iedzīvotāji noķerti, baudot 11 minūtes pēc kārtas bez celtniecības trokšņa",
+      ru: "Рига вводит муниципальный налог на тишину после того, как жители «поймали» 11 подряд минут без строительного шума"
+    },
+    excerpt: {
+      en: "City officials in Riga have approved an emergency Silence Stabilization Levy after acoustic monitors detected what experts described as 'an unsustainably peaceful interval' in central neighborhoods last Thursday. Authorities say the tax will ensure the capital maintains its legally ambiguous but culturally essential background level of drilling, reversing, and men shouting into courtyards.",
+      lv: "Rīgas amatpersonas ir apstiprinājušas ārkārtas Klusuma stabilizācijas nodevu pēc tam, kad akustiskie monitori pagājušajā ceturtdienā konstatēja to, ko eksperti raksturoja kā \"nepārliecinoši mierīgu intervālu\" centrālos mikrorajonos. Varas iestādes apgalvo, ka nodoklis nodrošinās, ka galvaspilsēta saglabā savu juridiski neskaidro, bet kultūras ziņā būtisko fona līmeni — urbšanu, manevrus atpakaļgaitā un vīriešu kliegšanu pagalmos.",
+      ru: "Городские власти Риги одобрили аварийный сбор за стабилизацию тишины после того, как акустические мониторы зафиксировали то, что эксперты описали как «неподдерживаемый по длительности интервал покоя» в центральных районах в прошлый четверг. По словам чиновников, налог обеспечит поддержание юридически туманного, но культурно важного фонового уровня сверления, маневров задним ходом и криков мужчин во дворы."
+    },
+    fullContent: {
+      en: `RIGA — In an extraordinary late-night session that lasted just under four hours and included two ceremonial microphone feedback incidents, Riga City Council voted 38–19 to introduce the country’s first municipal Silence Stabilization Levy, a targeted tax designed to discourage prolonged quiet in residential and mixed-use districts.
+
+The move follows a report from the Riga Department of Urban Continuity, which found that on Thursday at 14:17, several blocks in Centrs, Grizinkalns, and one statistically suspicious courtyard in Purvciems experienced a continuous 11 minutes and 12 seconds without audible drilling, leaf blowing, pavement cutting, accordion practice, or a neighbor loudly moving furniture for reasons no one could explain.
+
+'At first we assumed equipment failure,' said Baiba Krumina, senior acoustic resilience coordinator for the municipality, standing in front of a chart labeled NORMAL CITY SOUNDS versus CONCERNING CALM. 'But after cross-referencing tram squeal data, dog bark density, and the annual pattern of mysterious balcony hammering, we were forced to admit the silence was real. Frankly, the city was unprepared.'
+
+Under the new policy, households found producing more than seven uninterrupted minutes of peace between 08:00 and 19:00 may be subject to a levy of €14.50 per decibel missing below the neighborhood’s Historical Comfort Threshold. Repeat offenders could be required to host corrective noise measures, including light renovation, supervised tile cutting, or the playback of a man on speakerphone discussing maritime insurance in Russian from a parked BMW.
+
+Deputy Mayor Uldis Veismanis defended the measure, calling ambient disruption 'a pillar of Riga’s urban identity.'
+
+'People move here for many reasons — architecture, culture, affordable lunch offers if you know where to look — but they stay because the city sounds alive,' Veismanis said. 'If residents begin expecting birdsong and inner peace, we risk becoming administratively similar to Cesis, and no one at this table is prepared for that transition.'
+
+The tax has already drawn mixed reactions. In Teika, 34-year-old accountant and father of one Janis Sprogis admitted his family had unintentionally violated the proposed standard after their upstairs neighbor left for Sigulda for the weekend.
+
+'We were sitting in the kitchen, and suddenly we could hear our own refrigerator thinking,' Sprogis said. 'My wife asked if something was wrong with the building. My son, who is six, asked what that distant sound was. I had to tell him it was wind. He started crying.'
+
+Business groups, however, welcomed the levy. The Latvian Association of Medium-Intensity Contractors said the legislation would protect a fragile but essential sector of the economy. Chairwoman Iveta Miezite noted that nearly 63% of small firms in Riga depend on jobs that appear to involve reopening the same patch of pavement every eight months.
+
+'We cannot build a competitive Baltic capital on seasonal tranquility,' Miezite said. 'Silence does not employ men named Aigars holding coffee near orange plastic barriers.'
+
+To enforce the new rules, the city will deploy 120 acoustic wardens equipped with calibrated listening vests and municipal intuition. A pilot program in Agenskalns reportedly succeeded in reducing unauthorized calm by 41% after inspectors politely reminded residents to resume either sanding, arguing, or dragging chairs across old wooden floors.
+
+Not everyone is convinced. The civic advocacy group Breathe Riga called the tax punitive and 'anti-nap,' warning that vulnerable populations — including remote workers, pensioners, and people attempting to read one page of a book on a Sunday — would be disproportionately affected.
+
+Still, by Friday morning the council appeared united behind the principle that complete quiet is not a public good but a maintenance anomaly. As crews began digging a precautionary trench near an intersection that residents said had seemed 'finished,' city officials urged calm and reminded the public that any temporary sense of serenity can be reported through the Riga mobile app under the category 'Suspicious Atmosphere.'`,
+      lv: `RĪGA — Ārkārtas nakts sēdē, kas ilga nedaudz mazāk par četrām stundām un kurā notika divi ceremoniāli mikrofona atbalsu incidenti, Rīgas domes deputāti ar 38 pret 19 balsīm nobalsoja par valsts pirmās pašvaldības Klusuma stabilizācijas nodevas ieviešanu — mērķētu nodokli, kas paredzēts, lai atbaidītu ilgstošu klusumu dzīvojamajos un jauktas izmantošanas rajonos.
+
+Lēmums sekoja ziņojumam no Rīgas pilsētvides nepārtrauktības departamenta, kurā konstatēts, ka ceturtdien plkst. 14:17 vairāki kvartāli Centrā, Grīziņkalnā un viens statistiski aizdomīgs pagalms Purvciemā piedzīvoja nepārtraukamas 11 minūtes un 12 sekundes bez dzirdamas urbšanas, lapu pūšanas, ietves griešanas, akordeona mēģinājuma vai kaimiņa skaļas mēbeļu pārbīdes, par kuru iemeslu neviens nespēja izskaidrot.
+
+"Sākumā domājām, ka tā ir iekārtu kļūme," sacīja Baiba Krumiņa, pašvaldības vecākā akustiskās noturības koordinatore, stāvot pie diagrammas ar uzrakstu "PARASTIE PILSĒTAS TROKŠŅI" pret "BAŽĪGU KLUSUMU". "Bet, salīdzinot tramvaja čīkstēšanas datus, suņu rīkles blīvumu un gada izkārtni noslēpumainajai balkonu sišanas tradīcijai, bijām spiesti atzīt, ka klusums bija reāls. Godīgi sakot, pilsēta tam nebija gatava."
+
+Saskaņā ar jauno politiku mājsaimniecības, kuras konstatētas radīt vairāk nekā septiņas nepārtrauktas minūtes miera laikā no pulksten 08:00 līdz 19:00, var tikt pakļautas nodevai 14,50 € par katru decibelu, kas trūkst zem apkārtnes Vēsturiskā komforta sliekšņa. Recidivisti var tikt obligēti rīkot korektīvus trokšņa pasākumus, tostarp nelielus remontdarbus, uzraudzītu flīžu griešanu vai klausīties, kā vīrietis uz skaļruņa runā par jūras apdrošināšanu krievu valodā, sēžot pie stāvoša BMW.
+
+Domes priekšsēdētāja vietnieks Uldis Veismanis aizstāvēja pasākumu, saucot apkārtējās vides traucējumus par "Rīgas pilsētvides stūrakmeni".
+
+"Cilvēki šeit pārvācas daudziem iemesliem — arhitektūra, kultūra, lētas pusdienas, ja zini, kur meklēt — bet viņi paliek, jo pilsēta skan dzīvi," sacīja Veismanis. "Ja iedzīvotāji sāks gaidīt putnu dziedāšanu un iekšēju mieru, mēs riskējam administratīvi kļūt līdzīgi Cēsīm, un neviens pie šī galda nav tam gatavs."
+
+Nodoklis jau izraisījis pretrunīgas reakcijas. Teikā 34 gadus vecais grāmatvedis un viena bērna tētis Jānis Sproģis atklāja, ka viņa ģimene nejauši pārkāpusi plānoto normu pēc tam, kad viņu augšstāva kaimiņš aizbrauca uz Siguldu uz nedēļas nogali.
+
+"Sēdējām virtuvē, un pēkšņi varējām dzirdēt, kā mūsu ledusskapis domā," teica Sproģis. "Mana sieva pajautāja, vai ar ēku viss kārtībā. Mans sešgadīgais dēls jautāja, kas tas par tālu skaņu. Man nācās viņam pateikt, ka tas ir vējš. Viņš sāka raudāt."
+
+Uzņēmēju grupas tomēr sveica nodevu. Latvijas Vidējas Intensitātes Būvuzņēmēju asociācija paziņoja, ka likumdošana pasargās trauslu, bet būtisku ekonomikas nozari. Priekšsēdētāja Iveta Miezīte norādīja, ka gandrīz 63% mazo uzņēmumu Rīgā paļaujas uz darbiem, kas šķiet sastāvot no tās pašas ietves posma `,
+      ru: `РИГА — На чрезвычайной ночной сессии, длившейся чуть меньше четырёх часов и включавшей два церемониальных случая эффекта обратной связи микрофона, Городской совет Риги проголосовал 38–19 за введение первого в стране муниципального Сбора за стабилизацию тишины — целевого налога, призванного отучить от длительной тишины в жилых и смешанного назначения районах.
+
+Решение последовало за докладом Департамента городского непрерывности Риги, в котором говорилось, что в четверг в 14:17 на нескольких кварталах в Centrs, Grizinkalns и на одном статистически подозрительном дворе в Purvciems зафиксирован непрерывный промежуток 11 минут 12 секунд без слышимых звуков сверления, подметания листьев, резки асфальта, занятий на аккордеоне или громкой перестановки мебели соседом по причинам, которые никто не смог объяснить.
+
+«Сначала мы думали, что отказало оборудование», — сказала Байба Крумина, старший координатор по акустической устойчивости муниципалитета, стоя перед диаграммой с надписями «НОРМАЛЬНЫЕ ГОРОДСКИЕ ЗВУКИ» и «БЕСПОКОЯЩЕЕ ЗАТИХАНИЕ». «Но после сверки данных о скрипе трамваев, плотности собачьих лаем и годовых закономерностей загадочного стуков с балконов мы были вынуждены признать: тишина реально имела место. Честно говоря, город был не готов.»
+
+По новым правилам домохозяйства, допустившие более семи подряд минут покоя в период с 08:00 до 19:00, могут быть обложены сбором €14,50 за каждый децибел недостающий ниже Исторического порога комфорта района. Повторные нарушители могут быть обязаны принять корректирующие шумовые меры, включая небольшой ремонт, поднадзорную резку плитки или воспроизведение по громкой связи мужчины, обсуждающего морское страхование по‑русски из припаркованного BMW.
+
+Вице-мэр Улдис Вейсманис защищал инициативу, называя нарушение фоновой среды «опорой городского самобытства Риги».
+
+«Люди переезжают сюда по разным причинам — архитектура, культура, недорогие обеды, если знаешь, где искать, — но остаются потому, что город звучит живым», — сказал Вейсманис. «Если жители начнут ждать пения птиц и внутреннего покоя, мы рискуем административно стать похожими на Цесис, и никто за этим столом к такому переходу не готов.»
+
+Налог уже вызвал смешанную реакцию. В Тейке 34‑летний бухгалтер и отец одного ребёнка Янис Спрогис признался, что его семья непреднамеренно нарушила предложенный стандарт после того, как их сосед сверху уехал в Сигулду на выходные.
+
+«Мы сидели на кухне, и вдруг услышали, как наш собственный холодильник задумался», — сказал Спрогис. «Моя жена спросила, не случилось ли что‑то с домом. Мой шестилетний сын спросил, что это за дальний звук. Мне пришлось сказать, что это ветер. Он заплакал.»
+
+Деловые круги, напротив, приветствовали сбор. Латвийская ассоциация подрядчиков средней интенсивности заявила, что законодательство защитит хрупкий, но необходимый сектор экономики. Председатель Ивета Миезите отметила, что почти 63% малых фирм в Риге зависят от работ, которые выглядят как повторное вскрытие одного и того же куска покрытия каждые восемь месяцев.
+
+«Мы не можем строить конкурентоспособную балтийскую столицу на сезонной беззвучности», — сказала Миезите. «Тишина не создаёт рабочих мест для мужчин по имени Айгарс с чашкой кофе рядом с оранжевыми пластиковыми барьерами.»
+
+Для соблюдения новых правил город развернёт 120 акустических инспекторов, оснащённых калиброванными жилетами для прослушивания и муниципальной интуицией. Пилотная программа в Āgenskalns, по сообщениям, успешно сократила несанкционированное спокойствие на 41% после того, как инспекторы вежливо напомнили жителям возобновить шлифовку, споры или перетаскивание стульев по старому дощатому полу.
+
+Не все убеждены. Гражданская организация Breathe Riga назвала налог карательным и «анти‑дремотным», предупреждая, что уязвимые слои населения — включая удалённых работников, пенсионеров и людей, пытающихся прочесть одну страницу книги в воскресенье — пострадают несоразмерно.
+
+Тем не менее к пятничному утру совет, по всей видимости, объединился вокруг принципа, что полная тишина — не общественное благо, а эксплуатационная аномалия. Пока бригады начинали рыть предупредительную траншею возле перекрёстка, который жители говорили был «закончен», городские чиновники призвали сохранять спокойствие и напомнили общественности, что любое временное ощущение умиротворения можно сообщить через мобильное приложение Риги в категории «Подозрительная атмосфера».`
+    },
+    date: "Dec 5, 2026",
+    category: { en: "Science", lv: "Zinātne", ru: "Наука" },
+    categories: ["opinion"],
+    type: "news",
+    readTime: "6 min read",
+    imageUrl: "https://picsum.photos/seed/355/800/600",
+    author: { en: "By Laura Kalniņa", lv: "Rakstījusi Laura Kalniņa", ru: "Автор: Лаура Калниня" },
+    featured: true
+  },
+  {
     id: 354,
     slug: "riga-introduces-silent-tram-car-for-354",
     title: {
@@ -102,7 +193,7 @@ Pašlaik satiksmes plānotāji uzskata izmēģinājumu par veiksmīgu. Kad cetur
     readTime: "8 min read",
     imageUrl: "https://picsum.photos/seed/354/800/600",
     author: { en: "By Marina Ozola", lv: "Rakstījusi Marina Ozola", ru: "Автор: Марина Озола" },
-    featured: true
+    featured: false
   },
   {
     id: 353,
