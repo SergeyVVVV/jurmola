@@ -18,6 +18,93 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: 356,
+    slug: "riga-introduces-silent-tram-car-for-356",
+    title: {
+      en: "Riga Introduces Silent Tram Car for Passengers Who Want to Continue Looking Mildly Disappointed in Peace",
+      lv: "Rīga ievieš klusu tramvaja vagonu pasažieriem, kuri vēlas mierā turpināt izskatīties nedaudz vīlušies",
+      ru: "В Риге вводят тихий вагон для пассажиров, которые хотят в покое продолжать выглядеть слегка разочарованными"
+    },
+    excerpt: {
+      en: "City officials on Tuesday unveiled a new \"contemplative carriage\" on Tram No. 11, designed for residents who feel ordinary public transport has become too socially ambitious. The pilot program bans phone calls, loud sighing, cheerful greetings, and any discussion of real estate in Mārupe.",
+      lv: "Pilsētas amatpersonas otrdien atklāja jauno „kontemplatīvo vagonu” Tramvajā Nr. 11 — īpašu vagonu iedzīvotājiem, kuriem šķiet, ka parastais sabiedriskais transports kļūst pārāk sociāls. Pilotprojekts aizliedz telefona zvans, skaļas nopūtas, sirsnīgus sveicienus un jebkādas sarunas par nekustamo īpašumu Mārupē.",
+      ru: "Городские власти во вторник представили новый «созерцательный вагон» на трамвае №11, предназначенный для жителей, считающих, что обычный общественный транспорт стал слишком социально амбициозным. В пилоте запрещены телефонные разговоры, громкие вздохи, радостные приветствия и любые обсуждения недвижимости в Мāрупе."
+    },
+    fullContent: {
+      en: `RIGA — In what municipal planners are calling a major step forward for urban emotional infrastructure, Rīgas Satiksme this week launched Latvia’s first officially designated silent tram car, a special carriage where passengers may sit in uninterrupted quiet and maintain the traditional Baltic facial expression without interference.
+
+The new carriage, attached to selected Tram No. 11 routes between the city center and Mežaparks, is marked by a dark blue sign featuring a pine tree, a tea mug, and a person staring through a rain-speckled window. According to transport officials, the project was developed after a year-long study found that 68% of Riga passengers “would prefer not to hear any part of anyone else’s life before 9:40 a.m.,” while 22% said they objected to hearing it at any hour.
+
+“We are not against communication,” said Rīgas Satiksme spokesperson Elīna Rudzīte at a press conference held in a room so quiet several journalists later described it as “spiritually significant.” “We are simply creating a protected environment for residents who wish to travel in the culturally appropriate manner: still, reflective, and faintly burdened by weather.”
+
+Under the new rules, passengers in the silent tram car are prohibited from making phone calls, playing videos aloud, unwrapping snacks with “unnecessary optimism,” and initiating conversations that begin with the phrase, “Actually, Riga is becoming like Berlin.” Humming is permitted only if it cannot be identified. Coughing remains allowed but must be “brief and apologetic.”
+
+The policy also introduces a decibel limit for emotional expression. A visible sign near the doors warns that laughter exceeding 43 decibels may result in relocation to the regular carriage, where conditions are considered less controlled. To help passengers adjust, floor stickers indicate acceptable standing distances, ranging from “strangers” to “former classmates not prepared to acknowledge each other.”
+
+Commuters on the first day of the pilot praised the concept with the kind of restrained approval usually reserved for competent radiators. “It was excellent,” said office administrator Gints Ozoliņš, 41, without changing his tone or expression. “A teenager got on, looked around, and chose not to exist audibly. That is public service.”
+
+Others said the silent car reflected a deeper national need. “For years we have had forests, bogs, and November,” said sociologist and urban behavior researcher Dr. Maija Skuja of the Baltic Institute for Applied Reserve. “But modern city life has reduced access to dignified silence. Not everyone can leave work at lunchtime and stand near the sea for forty minutes.”
+
+To enforce the policy, Rīgas Satiksme has trained a small team of “acoustic stewards,” equipped with soft shoes, notebook-sized sound meters, and the authority to issue what the city calls low-intensity warnings. During Tuesday’s morning service, one steward reportedly intervened after two tourists from Spain began discussing Art Nouveau buildings with visible enthusiasm. They were asked to continue appreciating architecture in the adjacent standard carriage.
+
+Not all residents support the measure. The Latvian Association of Extroverts, founded in 2017 and currently believed to have nine active members, released a statement calling the tram car “divisive” and arguing that quiet should remain “an organic social outcome, not a state-managed one.” The statement was read aloud at a café in Āgenskalns and politely ignored.
+
+City officials say that if the trial succeeds, silent compartments may be added to trolleybuses and regional trains, with one proposal already under review for a “premium advanced silence” section on the Jūrmala line, where passengers would pay an extra €1.50 for heated seats and the right to gaze at pine trees without hearing anyone explain cryptocurrency.
+
+As Tram No. 11 pulled away from the National Theatre stop shortly after noon, the atmosphere inside the new carriage remained perfectly composed. Outside, traffic moved heavily through wet streets under a low grey sky. Inside, twenty-three passengers sat in total stillness, united at last by the profound civic pleasure of not having to participate.`,
+      lv: `RĪGA — To, ko pašvaldības plānotāji sauc par nozīmīgu soli uz priekšu pilsētiskajā emocionālajā infrastruktūrā, šonedēļ Rīgas Satiksme atzīmēja, palaidot Latvijas pirmo oficiāli norīkoto klusuma tramvaja vagonu — īpašu vagonu, kur pasažieri var sēdēt nepārtrauktā klusumā un uzturēt tradicionālo baltijas sejas izteiksmi bez traucējumiem.
+
+Jaunais vagonu, pievienotu atlasītajiem Tramvaja Nr. 11 maršrutiem starp centru un Mežaparku, iezīmē tumši zils zīme ar priežu koku, tējas krūzi un cilvēku, kas skatās cauri lietas piesārņotam logam. Pārvadājumu amatpersonu teiktais — projekts izstrādāts pēc gada ilga pētījuma, kas noskaidroja, ka 68% rīdzinieku „vēlētos nedzirdēt nevienu cita dzīves daļu pirms plkst. 9:40”, kamēr 22% sacīja, ka tam iebilst jebkurā diennakts stundā.
+
+„Mēs neesam pret komunikāciju,” preses konferencē, kas notika telpā, kuru vairāki žurnālisti vēlāk aprakstīja kā „garīgi nozīmīgu”, sacīja Rīgas Satiksmes pārstāve Elīna Rudzīte. „Mēs vienkārši radām aizsargātu vidi iedzīvotājiem, kuri vēlas ceļot kulturāli piemērotā veidā: mierīgi, pārdomāti un viegli noslogoti laika apstākļu dēļ.”
+
+Saskaņā ar jaunajiem noteikumiem klusuma vagonā pasažieriem aizliegts veikt telefona zvanus, atskaņot video skaļi, atritināt uzkodas ar „nevajadzīgu optimismu” un uzsākt sarunas, kas sākas ar frāzi „Patiesībā Rīga kļūst kā Berlīne”. Humors ir atļauts tikai tad, ja to nevar identificēt. Klepus joprojām ir pieļaujams, taču tam jābūt „īsam un atvainojošam”.
+
+Politis arī ieviests decibelu ierobežojums emocionālajai izpausmei. Redzama zīme pie durvīm brīdina, ka smieties skaļāk par 43 decibeliem var novest pie pārcelšanas uz parasto vagonu, kur situācija tiek uzskatīta par mazāk kontrolētu. Lai pasažieriem būtu vieglāk pielāgoties, uz grīdas ir uzlīmes, kas norāda pieļaujamās stāvēšanas distances — no „svešiniekiem” līdz „bijušiem klasesbiedriem, kas nav gatavi viens otru atzīt”.
+
+Pirmajā pilotā dienā pārvadātāji slavēja konceptu ar tādu atturīgu apstiprinājumu, kādu parasti izrāda kompetentas radiators. „Bija lieliski,” sacīja biroja administrators Gints Ozoliņš, 41, nemainot balsi vai sejas izteiksmi. „Uzbrauca pusaudzis, paskatījās apkārt un izlēma nedzīvot skaļi. Tas ir sabiedriskais dienests.”
+
+Citi sacīja, ka klusuma vagonu atklājums atspoguļo dziļāku nacionālu vajadzību. „Gadu desmitiem mums ir bijuši meži, purvi un novembris,” sacīja socioloģe un pilsētvedības uzvedības pētniece Dr. Maija Skuja no Baltijas Lietišķo Rezervju Institūta. „Bet mūsdienu pilsētas dzīve ir samazinājusi pieeju cienīgam klusumam. Ne visi var paēst pusdienas pārtraukumā un četrdesmit minūtes stāvēt pie jūras.”
+
+Lai nodrošinātu noteikumu ievērošanu, Rīgas Satiksme ir apmācījusi nelielu „akustisko stjuartu” komandu, aprīkotu ar mīkstām kurpēm, piezīmju blociņa lieluma skaņas mērītājiem un pilnvarām izdot to, ko pilsēta dēvē par zema intensitātes brīdinājumiem. Otrdienas rīta reisa laikā viens stjuarts, pēc ziņotā, iejaucās pēc tam, kad divi tūristi no Spānijas sāka ar redzamu entuziasmu apspriest jūgendstila ēkas. Viņiem tika lūgts turpināt arhitektūras novērtēšanu blakus esošajā parastajā vagonā.
+
+Ne visi iedzīvotāji atbalsta šo pasākumu. 2017. gadā dibinātā un pašlaik, kā uzskata, deviņu aktīvu biedru sastāvā esošā Latvijas Ekstrovertu Asociācija izplatīja paziņojumu, kurā tramvaja vagonu dēvēja par „sadalītāju” un apgalvoja, ka klusumam jāpaliek „organiskam sociālam rezultātam, nevis valsts pārvaldītam”. Paziņojums tika nolasīts skaļi kādā Āgenskalna kafejnīcā un pieklājīgi ignorēts.
+
+Pilsētas amatpersonas norāda, ka, ja izmēģinājums būs veiksmīgs, klusuma nodalījumi var tikt pievienoti trolejbusiem un reģionālajiem vilcieniem; ir jau apskatāms viens priekšlikums „premium uzlabotā klusuma” sadaļai Jūrmalas līnijā, kur pasažieri maksātu papildus 1,50 € par apsildāmām sēdvietām un tiesībām skatīties uz priedēm, neuzzinot, kas ir kriptovalūta.
+
+Kad Trams Nr. 11 nedaudz pēc pusdienlaika bija aizbraucis no Nacionālā teātra pieturas, jaunā vagona iekšiene saglabājās pilnīgi uzturēta. Ārā satiksme kustējās smagi pa mitrām ielām zem zema, pelēka debesu seguma. Iekšā divdesmit trīs pasažieri sēdēja pilnīgā klusumā, beidzot vienoti dziļā pilsoniskā priekā par to, ka nav jāiesaistās.`,
+      ru: `РИГА — В том, что муниципальные планировщики называют крупным шагом вперёд для городской эмоциональной инфраструктуры, Rīgas Satiksme на этой неделе запустила первый в Латвии официально выделенный тихий вагон — специальный отсек, где пассажиры могут сидеть в непрерывной тишине и поддерживать традиционное балтийское выражение лица без вмешательств.
+
+Новый вагон, прицеплённый к отдельным рейсам трамвая №11 между центром города и Мезапарксом, отмечен тёмно‑синей табличкой с изображением сосны, чашки чая и человека, смотрящего в окно, усыпанное дождевыми пятнами. По словам представителей транспорта, проект был разработан после годичного исследования, показавшего, что 68% рижских пассажиров «предпочли бы не слышать никакую часть чьей‑либо жизни до 9:40 утра», тогда как 22% заявили, что возражают против её слышимости в любое время суток.
+
+«Мы не против общения», — сказала пресс‑секретарь Rīgas Satiksme Элина Рудзите на пресс‑конференции, прошедшей в комнате, которую несколько журналистов позже описали как «духовно значимую». «Мы просто создаём защищённую среду для жителей, желающих путешествовать в культурно уместном виде: неподвижно, задумчиво и слегка обременёнными погодой.»
+
+Согласно новым правилам, в тихом вагоне пассажирам запрещено разговаривать по телефону, включать видео громко, разворачивать перекусы с «ненужным оптимизмом» и начинать беседы, фраза которых начинается со слов «На самом деле Рига становится как Берлин». Напевать разрешается только если мелодию нельзя опознать. Кашлять можно, но «кратко и с извинением». 
+
+Политика также вводит предел децибел для выражения эмоций. Видимая табличка у дверей предупреждает, что смех свыше 43 децибел может привести к переселению в обычный вагон, где условия считаются менее контролируемыми. Чтобы помочь пассажирам сориентироваться, на полу наклеены стикеры, указывающие допустимые дистанции для стояния — от «незнакомцы» до «бывшие одноклассники, не готовые признать друг друга».
+
+Коммутанты в первый день пилота оценили концепцию с той степенью сдержанного одобрения, которая обычно предназначается компетентным радиаторам. «Это было прекрасно», — сказал офисный администратор Гинтс Озолиньш, 41 год, не меняя ни тона, ни выражения лица. «Зашёл подросток, огляделся и решил существовать неслышно. Это и есть общественная услуга.»
+
+Другие сочли, что тихий вагон отражает более глубокую национальную потребность. «Годами у нас были леса, болота и ноябрь», — сказала социолог и исследователь городского поведения доктор Майя Скуя из Балтийского института прикладного резерва. «Но современная городская жизнь сократила доступ к достойной тишине. Не каждый может уйти с работы в обед и постоять у моря сорок минут.»
+
+Для обеспечения соблюдения правил Rīgas Satiksme обучила небольшую команду «акустических смотрителей», оснащённых мягкой обувью, шумомерами размером с блокнот и полномочиями выдавать то, что город называет предупреждениями низкой интенсивности. В ходе утреннего рейса один из смотрителей, по сообщениям, вмешался после того, как двое туристов из Испании начали обсуждать здания в стиле модерн с заметным энтузиазмом. Их попросили продолжить восхищаться архитектурой в соседнем стандартном вагоне.
+
+Поддерживают не все. Латвийская ассоциация экстравертов, основанная в 2017 году и, как полагают, насчитывающая девять активных членов, выпустила заявление, в котором назвала вагон «разделяющим» и утверждала, что тишина должна оставаться «органическим социальным результатом, а не управляемым государством». Заявление зачитали вслух в кафе в Агенскалнсе и вежливо проигнорировали.
+
+Городские власти говорят, что если эксперимент удался, тихие отсеки могут появиться в троллейбусах и региональных поездах, причём уже рассматривается предложение о секции «премиальной продвинутой тишины» на Юрмальской ветке, где пассажиры будут платить дополнительно €1,50 за подогреваемые сиденья и за право смотреть на сосны, не слыша при этом никого, объясняющего криптовалюту.
+
+Когда трамвай №11 отъехал от остановки у Национального театра вскоре после полудня, атмосфера внутри нового вагона оставалась безупречно сдержанной. Снаружи через мокрые улицы шёл тяжёлый поток машин под низким серым небом. Внутри двадцать три пассажира сидели в полной тишине, наконец объединённые глубинным гражданским удовольствием от того, что не пришлось участвовать.`
+    },
+    date: "Dec 6, 2026",
+    category: { en: "Science", lv: "Zinātne", ru: "Наука" },
+    categories: ["opinion"],
+    type: "news",
+    readTime: "6 min read",
+    imageUrl: "https://picsum.photos/seed/356/800/600",
+    author: { en: "By Marina Ozola", lv: "Rakstījusi Marina Ozola", ru: "Автор: Марина Озола" },
+    featured: true
+  },
+  {
     id: 355,
     slug: "riga-introduces-municipal-silence-tax-after-355",
     title: {
@@ -106,7 +193,7 @@ Uzņēmēju grupas tomēr sveica nodevu. Latvijas Vidējas Intensitātes Būvuz�
     readTime: "6 min read",
     imageUrl: "https://picsum.photos/seed/355/800/600",
     author: { en: "By Laura Kalniņa", lv: "Rakstījusi Laura Kalniņa", ru: "Автор: Лаура Калниня" },
-    featured: true
+    featured: false
   },
   {
     id: 354,
